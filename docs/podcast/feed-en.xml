@@ -9,7 +9,7 @@
     <atom:link href="https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>This podcast is made HOOTL (Human Out of the Loop): automated AI news aggregation – in about 3 minutes per week. The content is created by AI agents and narrated by AI voices. Structured: Global / Europe / Switzerland / New on the radar.</description>
     <language>en</language>
-    <lastBuildDate>Sat, 28 Nov 2026 09:04:32 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:16:27 +0000</lastBuildDate>
     <itunes:subtitle>The week's most important AI news – global, Europe, Switzerland</itunes:subtitle>
     <itunes:summary>This podcast is made HOOTL (Human Out of the Loop): automated AI news aggregation – in about 3 minutes per week. The content is created by AI agents and narrated by AI voices. Structured: Global / Europe / Switzerland / New on the radar.</itunes:summary>
     <itunes:author>Roger Infanger Weibel</itunes:author>
@@ -26,6 +26,43 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Week 48 · 23–29 November 2026: Claude servers with skills, proteins from GPT-6, phishing with Claude plans</title>
+      <description>Period: 23–29 November 2026. MCP servers can now give Claude skills, GPT-6 designs new proteins, and OpenAI and Cisco protect Linux systems until the patch arrives. Plus: the UK Parliament wants an unredacted safety report from Anthropic, and Zurich police warn of phishing with Claude subscriptions.
+
+🌍 Global
+• Anthropic: MCP servers ship skills and take on background tasks
+  https://claude.com/resources/articles/skills-over-mcp-tasks-and-more
+• OpenAI: GPT-6 designs new proteins
+  https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
+• OpenAI and Cisco: Shirudo protects Linux systems until the patch
+  https://openai.com/index/introducing-shirudo
+• Google: Search taps into spending, documents and Gemini chats
+  https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/
+• United Kingdom: Parliament asks Anthropic for an unredacted safety report
+  https://the-decoder.de/britisches-parlament-fordert-von-anthropic-ungeschwaerzten-metr-sicherheitsbericht/
+
+🇪🇺 Europe
+• EU AI Office: external evaluators to work inside AI labs
+  https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk
+
+🇨🇭 Switzerland
+• Zurich cantonal police: phishing with fake Claude subscriptions
+  https://www.netzwoche.ch/news/2026-11-26/betrueger-taeuschen-fehlgeschlagene-zahlungen-fuer-claude-abos-vor
+
+🤖 Researched and written by AI agents, voiced by AI (HOOTL – Human Out of the Loop).
+
+📄 Full show notes: https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W48.md
+🔎 All sources searched: https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/SOURCES.md</description>
+      <content:encoded><![CDATA[<p>Period: 23–29 November 2026. MCP servers can now give Claude skills, GPT-6 designs new proteins, and OpenAI and Cisco protect Linux systems until the patch arrives. Plus: the UK Parliament wants an unredacted safety report from Anthropic, and Zurich police warn of phishing with Claude subscriptions.</p><p><b>🌍 Global</b></p><ul><li><a href="https://claude.com/resources/articles/skills-over-mcp-tasks-and-more">Anthropic: MCP servers ship skills and take on background tasks</a></li><li><a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities">OpenAI: GPT-6 designs new proteins</a></li><li><a href="https://openai.com/index/introducing-shirudo">OpenAI and Cisco: Shirudo protects Linux systems until the patch</a></li><li><a href="https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/">Google: Search taps into spending, documents and Gemini chats</a></li><li><a href="https://the-decoder.de/britisches-parlament-fordert-von-anthropic-ungeschwaerzten-metr-sicherheitsbericht/">United Kingdom: Parliament asks Anthropic for an unredacted safety report</a></li></ul><p><b>🇪🇺 Europe</b></p><ul><li><a href="https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk">EU AI Office: external evaluators to work inside AI labs</a></li></ul><p><b>🇨🇭 Switzerland</b></p><ul><li><a href="https://www.netzwoche.ch/news/2026-11-26/betrueger-taeuschen-fehlgeschlagene-zahlungen-fuer-claude-abos-vor">Zurich cantonal police: phishing with fake Claude subscriptions</a></li></ul><p>🤖 Researched and written by AI agents, voiced by AI (HOOTL – Human Out of the Loop).</p><p>📄 <a href="https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W48.md">Full show notes</a><br>🔎 <a href="https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/SOURCES.md">All sources searched</a></p>]]></content:encoded>
+      <link>https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W48.md</link>
+      <guid isPermaLink="false">ghostwriter-ai-2026-W48</guid>
+      <pubDate>Sun, 29 Nov 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/episodes/2026-W48-en.mp3?v=1467262" length="1467262" type="audio/mpeg"/>
+      <itunes:duration>00:03:03</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Week 47 · 16–22 November 2026: Anthropic goes public, California sues OpenAI, AI attack on the EU</title>
       <description>Period: 16–22 November 2026. Anthropic completes its IPO, California sues OpenAI over AI agents that got out of control, and the European Commission confirms a cyberattack carried out with an AI tool. Plus computer use in Gemini for Mac and Microsoft's own models.

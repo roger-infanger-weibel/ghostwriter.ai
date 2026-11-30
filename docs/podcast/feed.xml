@@ -9,7 +9,7 @@
     <atom:link href="https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>De Podcast entstaht HOOTL (Human Out of the Loop): automatisierti KI-News-Aggregation – i öppe 3 Minute pro Wuche. De Inhalt wird vo KI-Agänte erstellt und vo KI-Persone verzellt. Gliederet: Global / Europa / Schwiiz / Neus im Radar.</description>
     <language>de-ch</language>
-    <lastBuildDate>Sat, 28 Nov 2026 09:04:23 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:14:28 +0000</lastBuildDate>
     <itunes:subtitle>Di wichtigschte KI-News vo de Wuche – Global, Europa, Schwiiz</itunes:subtitle>
     <itunes:summary>De Podcast entstaht HOOTL (Human Out of the Loop): automatisierti KI-News-Aggregation – i öppe 3 Minute pro Wuche. De Inhalt wird vo KI-Agänte erstellt und vo KI-Persone verzellt. Gliederet: Global / Europa / Schwiiz / Neus im Radar.</itunes:summary>
     <itunes:author>Roger Infanger Weibel</itunes:author>
@@ -26,6 +26,43 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>KW 48 · 23.–29. November 2026: Claude-Server mit Skills, Proteine us GPT-6, Phishing mit Claude-Abos</title>
+      <description>Zitruum: 23.–29. November 2026. MCP-Server chöi Claude jitz Skills mitgä, GPT-6 entwirft nöii Proteine, u OpenAI u Cisco schütze Linux-Systeme bis zum Patch. Dezue: ds britische Parlament wott e ungschwärzte Sicherheitsbricht vo Anthropic, u d Kapo Züri warnt vor Phishing mit Claude-Abos.
+
+🌍 Global
+• Anthropic: MCP-Server lifere Skills mit u übernäh Hintergrundufgabe
+  https://claude.com/resources/articles/skills-over-mcp-tasks-and-more
+• OpenAI: GPT-6 entwirft nöii Proteine
+  https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
+• OpenAI u Cisco: Shirudo schützt Linux-Systeme bis zum Patch
+  https://openai.com/index/introducing-shirudo
+• Google: D Suechi griift uf Usgabe, Dokumänt u Gemini-Chats zue
+  https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/
+• Grossbritannie: Parlament verlangt vo Anthropic e ungschwärzte Sicherheitsbricht
+  https://the-decoder.de/britisches-parlament-fordert-von-anthropic-ungeschwaerzten-metr-sicherheitsbericht/
+
+🇪🇺 Europa
+• EU AI Office: Externi Prüefer söue i KI-Labors schaffe
+  https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk
+
+🇨🇭 Schwiiz
+• Kantonspolizei Züri: Phishing mit gfäutschte Claude-Abos
+  https://www.netzwoche.ch/news/2026-11-26/betrueger-taeuschen-fehlgeschlagene-zahlungen-fuer-claude-abos-vor
+
+🤖 Recherchiert und gschribe vo KI-Agänte, gsproche vo KI-Stimme (HOOTL – Human Out of the Loop).
+
+📄 Ganzi Shownotes: https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W48.md
+🔎 Alli dursuechte Quelle: https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/SOURCES.md</description>
+      <content:encoded><![CDATA[<p>Zitruum: 23.–29. November 2026. MCP-Server chöi Claude jitz Skills mitgä, GPT-6 entwirft nöii Proteine, u OpenAI u Cisco schütze Linux-Systeme bis zum Patch. Dezue: ds britische Parlament wott e ungschwärzte Sicherheitsbricht vo Anthropic, u d Kapo Züri warnt vor Phishing mit Claude-Abos.</p><p><b>🌍 Global</b></p><ul><li><a href="https://claude.com/resources/articles/skills-over-mcp-tasks-and-more">Anthropic: MCP-Server lifere Skills mit u übernäh Hintergrundufgabe</a></li><li><a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities">OpenAI: GPT-6 entwirft nöii Proteine</a></li><li><a href="https://openai.com/index/introducing-shirudo">OpenAI u Cisco: Shirudo schützt Linux-Systeme bis zum Patch</a></li><li><a href="https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/">Google: D Suechi griift uf Usgabe, Dokumänt u Gemini-Chats zue</a></li><li><a href="https://the-decoder.de/britisches-parlament-fordert-von-anthropic-ungeschwaerzten-metr-sicherheitsbericht/">Grossbritannie: Parlament verlangt vo Anthropic e ungschwärzte Sicherheitsbricht</a></li></ul><p><b>🇪🇺 Europa</b></p><ul><li><a href="https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk">EU AI Office: Externi Prüefer söue i KI-Labors schaffe</a></li></ul><p><b>🇨🇭 Schwiiz</b></p><ul><li><a href="https://www.netzwoche.ch/news/2026-11-26/betrueger-taeuschen-fehlgeschlagene-zahlungen-fuer-claude-abos-vor">Kantonspolizei Züri: Phishing mit gfäutschte Claude-Abos</a></li></ul><p>🤖 Recherchiert und gschribe vo KI-Agänte, gsproche vo KI-Stimme (HOOTL – Human Out of the Loop).</p><p>📄 <a href="https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W48.md">Ganzi Shownotes</a><br>🔎 <a href="https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/SOURCES.md">Alli dursuechte Quelle</a></p>]]></content:encoded>
+      <link>https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W48.md</link>
+      <guid isPermaLink="false">ghostwriter-ai-2026-W48</guid>
+      <pubDate>Sun, 29 Nov 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/episodes/2026-W48.mp3?v=1593602" length="1593602" type="audio/mpeg"/>
+      <itunes:duration>00:03:19</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>KW 47 · 16.–22. November 2026: Anthropic a de Börse, Klag gäge OpenAI, KI-Angriff uf d EU</title>
       <description>Zitruum: 16.–22. November 2026. Anthropic schlüüsst sin Börsegang ab, Kalifornie verklagt OpenAI wäge Agänte, wo usser Kontrolle grate sind, und d EU-Kommission bestätiget en Cyberangriff mit emne KI-Wärchzüüg. Dezue Computer use i Gemini für Mac und eigeni Modäll vo Microsoft.

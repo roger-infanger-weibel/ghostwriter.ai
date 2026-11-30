@@ -160,5 +160,52 @@
         "url": "https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act"
       }
     ]
+  },
+  {
+    "id": "2026-W48",
+    "title": "KW 48 · 23.–29. November 2026: Claude-Server mit Skills, Proteine us GPT-6, Phishing mit Claude-Abos",
+    "description": "Zitruum: 23.–29. November 2026. MCP-Server chöi Claude jitz Skills mitgä, GPT-6 entwirft nöii Proteine, u OpenAI u Cisco schütze Linux-Systeme bis zum Patch. Dezue: ds britische Parlament wott e ungschwärzte Sicherheitsbricht vo Anthropic, u d Kapo Züri warnt vor Phishing mit Claude-Abos.",
+    "post": "posts/2026-W48.md",
+    "news": [
+      {
+        "region": "global",
+        "title": "Anthropic: MCP-Server lifere Skills mit u übernäh Hintergrundufgabe",
+        "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"
+      },
+      {
+        "region": "global",
+        "title": "OpenAI: GPT-6 entwirft nöii Proteine",
+        "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+      },
+      {
+        "region": "global",
+        "title": "OpenAI u Cisco: Shirudo schützt Linux-Systeme bis zum Patch",
+        "url": "https://openai.com/index/introducing-shirudo"
+      },
+      {
+        "region": "global",
+        "title": "Google: D Suechi griift uf Usgabe, Dokumänt u Gemini-Chats zue",
+        "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/"
+      },
+      {
+        "region": "global",
+        "title": "Grossbritannie: Parlament verlangt vo Anthropic e ungschwärzte Sicherheitsbricht",
+        "url": "https://the-decoder.de/britisches-parlament-fordert-von-anthropic-ungeschwaerzten-metr-sicherheitsbericht/"
+      },
+      {
+        "region": "europa",
+        "title": "EU AI Office: Externi Prüefer söue i KI-Labors schaffe",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk"
+      },
+      {
+        "region": "schweiz",
+        "title": "Kantonspolizei Züri: Phishing mit gfäutschte Claude-Abos",
+        "url": "https://www.netzwoche.ch/news/2026-11-26/betrueger-taeuschen-fehlgeschlagene-zahlungen-fuer-claude-abos-vor"
+      }
+    ],
+    "file": "episodes/2026-W48.mp3",
+    "bytes": 1593602,
+    "duration_seconds": 199,
+    "pub_date": "Sun, 29 Nov 2026 17:00:00 +0000"
   }
 ]

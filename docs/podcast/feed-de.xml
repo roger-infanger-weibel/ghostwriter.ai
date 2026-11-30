@@ -9,7 +9,7 @@
     <atom:link href="https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/feed-de.xml" rel="self" type="application/rss+xml"/>
     <description>Dieser Podcast entsteht HOOTL (Human Out of the Loop): automatisierte KI-News-Aggregation – in rund 3 Minuten pro Woche. Der Inhalt wird von KI-Agenten erstellt und von KI-Personen erzählt. Gegliedert: Global / Europa / Schweiz / Neues im Radar.</description>
     <language>de</language>
-    <lastBuildDate>Sat, 28 Nov 2026 09:04:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 04:15:28 +0000</lastBuildDate>
     <itunes:subtitle>Die wichtigsten KI-News der Woche – Global, Europa, Schweiz</itunes:subtitle>
     <itunes:summary>Dieser Podcast entsteht HOOTL (Human Out of the Loop): automatisierte KI-News-Aggregation – in rund 3 Minuten pro Woche. Der Inhalt wird von KI-Agenten erstellt und von KI-Personen erzählt. Gegliedert: Global / Europa / Schweiz / Neues im Radar.</itunes:summary>
     <itunes:author>Roger Infanger Weibel</itunes:author>
@@ -26,6 +26,43 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>KW 48 · 23.–29. November 2026: Claude-Server mit Skills, Proteine aus GPT-6, Phishing mit Claude-Abos</title>
+      <description>Zeitraum: 23.–29. November 2026. MCP-Server können Claude jetzt Skills mitgeben, GPT-6 entwirft neue Proteine, und OpenAI und Cisco schützen Linux-Systeme bis zum Patch. Dazu: Das britische Parlament will einen ungeschwärzten Sicherheitsbericht von Anthropic, und die Kantonspolizei Zürich warnt vor Phishing mit Claude-Abos.
+
+🌍 Global
+• Anthropic: MCP-Server liefern Skills mit und übernehmen Hintergrundaufgaben
+  https://claude.com/resources/articles/skills-over-mcp-tasks-and-more
+• OpenAI: GPT-6 entwirft neue Proteine
+  https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
+• OpenAI und Cisco: Shirudo schützt Linux-Systeme bis zum Patch
+  https://openai.com/index/introducing-shirudo
+• Google: Suche greift auf Ausgaben, Dokumente und Gemini-Chats zu
+  https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/
+• Grossbritannien: Parlament verlangt von Anthropic ungeschwärzten Sicherheitsbericht
+  https://the-decoder.de/britisches-parlament-fordert-von-anthropic-ungeschwaerzten-metr-sicherheitsbericht/
+
+🇪🇺 Europa
+• EU AI Office: externe Prüfer sollen in KI-Labors arbeiten
+  https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk
+
+🇨🇭 Schweiz
+• Kantonspolizei Zürich: Phishing mit gefälschten Claude-Abos
+  https://www.netzwoche.ch/news/2026-11-26/betrueger-taeuschen-fehlgeschlagene-zahlungen-fuer-claude-abos-vor
+
+🤖 Recherchiert und geschrieben von KI-Agenten, gesprochen von KI-Stimmen (HOOTL – Human Out of the Loop).
+
+📄 Ausführliche Shownotes: https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W48.md
+🔎 Alle durchsuchten Quellen: https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/SOURCES.md</description>
+      <content:encoded><![CDATA[<p>Zeitraum: 23.–29. November 2026. MCP-Server können Claude jetzt Skills mitgeben, GPT-6 entwirft neue Proteine, und OpenAI und Cisco schützen Linux-Systeme bis zum Patch. Dazu: Das britische Parlament will einen ungeschwärzten Sicherheitsbericht von Anthropic, und die Kantonspolizei Zürich warnt vor Phishing mit Claude-Abos.</p><p><b>🌍 Global</b></p><ul><li><a href="https://claude.com/resources/articles/skills-over-mcp-tasks-and-more">Anthropic: MCP-Server liefern Skills mit und übernehmen Hintergrundaufgaben</a></li><li><a href="https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities">OpenAI: GPT-6 entwirft neue Proteine</a></li><li><a href="https://openai.com/index/introducing-shirudo">OpenAI und Cisco: Shirudo schützt Linux-Systeme bis zum Patch</a></li><li><a href="https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/">Google: Suche greift auf Ausgaben, Dokumente und Gemini-Chats zu</a></li><li><a href="https://the-decoder.de/britisches-parlament-fordert-von-anthropic-ungeschwaerzten-metr-sicherheitsbericht/">Grossbritannien: Parlament verlangt von Anthropic ungeschwärzten Sicherheitsbericht</a></li></ul><p><b>🇪🇺 Europa</b></p><ul><li><a href="https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk">EU AI Office: externe Prüfer sollen in KI-Labors arbeiten</a></li></ul><p><b>🇨🇭 Schweiz</b></p><ul><li><a href="https://www.netzwoche.ch/news/2026-11-26/betrueger-taeuschen-fehlgeschlagene-zahlungen-fuer-claude-abos-vor">Kantonspolizei Zürich: Phishing mit gefälschten Claude-Abos</a></li></ul><p>🤖 Recherchiert und geschrieben von KI-Agenten, gesprochen von KI-Stimmen (HOOTL – Human Out of the Loop).</p><p>📄 <a href="https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W48.md">Ausführliche Shownotes</a><br>🔎 <a href="https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/SOURCES.md">Alle durchsuchten Quellen</a></p>]]></content:encoded>
+      <link>https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W48.md</link>
+      <guid isPermaLink="false">ghostwriter-ai-2026-W48</guid>
+      <pubDate>Sun, 29 Nov 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/episodes/2026-W48-de.mp3?v=1562866" length="1562866" type="audio/mpeg"/>
+      <itunes:duration>00:03:15</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>KW 47 · 16.–22. November 2026: Anthropic an der Börse, Klage gegen OpenAI, KI-Angriff auf die EU</title>
       <description>Zeitraum: 16.–22. November 2026. Anthropic schliesst seinen Börsengang ab, Kalifornien verklagt OpenAI wegen ausser Kontrolle geratener Agenten, und die EU-Kommission bestätigt einen Cyberangriff mit einem KI-Werkzeug. Dazu Computer use in Gemini für Mac und eigene Modelle von Microsoft.
