@@ -1,6 +1,6 @@
 # KI-Glossar
 
-Generiert aus glossary/terms.yaml – Stand 2026-11-01.  
+Generiert aus glossary/terms.yaml – Stand 2026-12-01.  
 Änderungen bitte per PR im Repo, nicht direkt im Wiki.
 
 ## 1. Grundlagen & Kernkonzepte
@@ -156,6 +156,9 @@ graph TD
 | Multimodalitaet | Multimodality | Faehigkeit, verschiedene Datentypen (Bild, Text, Audio) gleichzeitig zu verarbeiten. | Eigenschaft moderner Modelle. | [1](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [2](https://www.ibm.com/topics/multimodal-ai) |
 | Prompt Injection | Prompt Injection | Angriff, bei dem Nutzer Sicherheitsregeln durch Tricks umgehen. | Sicherheitsrisiko bei LLMs. | [1](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [2](https://digitaleneuordnung.de/blog/ki-begriffe) |
 | Mehrstufiger Dialog | Multi-Turn Conversation | Die Fähigkeit einer KI, einen echten Dialog über mehrere Nachrichten hinweg unter Wahrung des Kontexts zu führen. | Ist die Voraussetzung für flüssige Gespräche, in denen man auf vorherige Aussagen Bezug nehmen kann. | [1](https://joerg-loehr.com/ki-glossar) |
+| Agent Skills | Agent Skills | Ordner mit Anleitungen, Skripten und Ressourcen, die ein KI-Agent bei Bedarf lädt, um eine bestimmte Aufgabe zuverlässig zu erledigen. | Als offener Standard von vielen Agent-Plattformen unterstützt, sodass Skills einmal geschrieben und plattformübergreifend genutzt werden können. | [1](https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation), [2](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) |
+| Computer-Steuerung (Computer Use) | Computer Use | Fähigkeit eines KI-Agenten, eine grafische Oberfläche wie ein Mensch zu bedienen: Bildschirm erfassen, klicken, tippen und Formulare ausfüllen. | Ermöglicht Automatisierung auch ohne Schnittstelle, verlangt aber klare Freigaben, weil der Agent Bildschirminhalte sieht und Aktionen auslöst. | [1](https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/), [2](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) |
+| Elicitation (Rückfrage an Nutzer) | Elicitation | MCP-Funktion, mit der ein Server während eines laufenden Ablaufs gezielt fehlende Angaben beim Nutzer nachfragt. | Hält den Menschen im Ablauf, statt dass der Agent fehlende Angaben errät. | [1](https://modelcontextprotocol.io/specification/draft/client/elicitation), [2](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) |
 
 ## 5. Computer Vision & Robotik
 
@@ -229,6 +232,9 @@ graph TD
 | Model Drift | Model Drift | Leistungsabfall einer KI, wenn sich die Aussenwelt nach dem Training aendert. | Problem im laufenden Betrieb. | [1](https://mdai.ch/blog/von-llm-bis-halluzination/) |
 | KI-Governance | AI Governance | Ein verbindliches Regelwerk (Vorgaben, Freigaben, Kontrollen) für den KI-Einsatz im Unternehmen. | Garantiert eine rechtssichere und ethische Nutzung von KI-Modellen. | – |
 | KI-Kompetenz | AI Literacy | Die Fähigkeit von Personen, KI-Systeme, deren Risiken und Grenzen zu verstehen und verantwortungsvoll zu nutzen. | Wird im EU AI Act explizit als Schulungspflicht für Organisationen gefordert. | [1](https://joerg-loehr.com/ki-glossar) |
+| Grundrechte-Folgenabschätzung (FRIA) | Fundamental Rights Impact Assessment (FRIA) | Prüfung nach Artikel 27 EU AI Act, mit der bestimmte Betreiber von Hochrisiko-KI-Systemen deren Auswirkungen auf Grundrechte bewerten. | Legt fest, welche Dokumentation Betreiber vor dem Einsatz von Hochrisiko-KI erstellen müssen. | [1](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act) |
+| GPAI-Modell mit systemischem Risiko | GPAI Model with Systemic Risk | KI-Modell mit allgemeinem Verwendungszweck, das laut EU AI Act wegen hoher Fähigkeiten zusätzliche Pflichten wie Evaluationen und Risikomanagement erfüllen muss. | Betrifft grosse Basismodelle führender Anbieter und bestimmt, wie das EU AI Office sie beaufsichtigt. | [1](https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk) |
+| Zero Data Retention (ZDR) | Zero Data Retention (ZDR) | Vereinbarung, bei der ein KI-Anbieter Eingaben und Ausgaben nach der Bearbeitung einer Anfrage nicht speichert. | Wichtig für sensible Daten und Datenschutz; nicht jedes Modell und nicht jede Funktion ist dafür freigegeben. | [1](https://platform.claude.com/docs/en/build-with-claude/zero-data-retention) |
 
 ## 7. Industrie & Medizin
 
