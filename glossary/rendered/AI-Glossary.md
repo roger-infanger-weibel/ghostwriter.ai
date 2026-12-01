@@ -1,6 +1,6 @@
 # AI Glossary
 
-Generated from glossary/terms.yaml – as of 2026-11-01.  
+Generated from glossary/terms.yaml – as of 2026-12-01.  
 Changes please via PR in the repo, not directly in the Wiki.
 
 ## 1. Fundamentals & Core Concepts
@@ -156,6 +156,9 @@ graph TD
 | Multimodality | Multimodalitaet | The ability to process different data types (image, text, audio) at the same time. | A property of modern models. | [1](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [2](https://www.ibm.com/topics/multimodal-ai) |
 | Prompt Injection | Prompt Injection | An attack in which users bypass safety rules through tricks. | A security risk with LLMs. | [1](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [2](https://digitaleneuordnung.de/blog/ki-begriffe) |
 | Multi-Turn Conversation | Mehrstufiger Dialog | An AI's ability to hold a real conversation across several messages while keeping context. | The prerequisite for fluid conversations that refer back to earlier statements. | [1](https://joerg-loehr.com/ki-glossar) |
+| Agent Skills | Agent Skills | Folders of instructions, scripts, and resources that an AI agent loads on demand to reliably carry out a specific task. | As an open standard supported by many agent platforms, skills can be written once and reused across platforms. | [1](https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation), [2](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) |
+| Computer Use | Computer-Steuerung (Computer Use) | The ability of an AI agent to operate a graphical interface like a person: reading the screen, clicking, typing, and filling in forms. | Enables automation even where no API exists, but requires clear permissions because the agent sees screen content and triggers actions. | [1](https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/), [2](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) |
+| Elicitation | Elicitation (Rückfrage an Nutzer) | An MCP feature that lets a server ask the user for missing information while a workflow is running. | Keeps the human in the loop instead of having the agent guess missing details. | [1](https://modelcontextprotocol.io/specification/draft/client/elicitation), [2](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) |
 
 ## 5. Computer Vision & Robotics
 
@@ -229,6 +232,9 @@ graph TD
 | Model Drift | Model Drift | The decline in an AI's performance as the real world changes after training. | A problem during ongoing operation. | [1](https://mdai.ch/blog/von-llm-bis-halluzination/) |
 | AI Governance | KI-Governance | A binding set of rules (mandates, approvals, controls) for AI use within a company. | Guarantees legally sound and ethical use of AI models. | – |
 | AI Literacy | KI-Kompetenz | A person's ability to understand AI systems, their risks and limits, and use them responsibly. | Explicitly required as a training obligation for organizations under the EU AI Act. | [1](https://joerg-loehr.com/ki-glossar) |
+| Fundamental Rights Impact Assessment (FRIA) | Grundrechte-Folgenabschätzung (FRIA) | An assessment under Article 27 of the EU AI Act in which certain deployers of high-risk AI systems evaluate their impact on fundamental rights. | Defines what documentation deployers must prepare before putting high-risk AI into use. | [1](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act) |
+| GPAI Model with Systemic Risk | GPAI-Modell mit systemischem Risiko | A general-purpose AI model that, under the EU AI Act, must meet additional obligations such as evaluations and risk management due to its high capabilities. | Applies to large foundation models from leading providers and shapes how the EU AI Office supervises them. | [1](https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk) |
+| Zero Data Retention (ZDR) | Zero Data Retention (ZDR) | An arrangement under which an AI provider does not retain prompts and outputs after processing a request. | Important for sensitive data and privacy; not every model or feature is eligible for it. | [1](https://platform.claude.com/docs/en/build-with-claude/zero-data-retention) |
 
 ## 7. Industry & Medicine
 

@@ -1,5 +1,5 @@
 schema_version: 1
-last_rendered: '2026-11-01'
+last_rendered: '2026-12-01'
 last_migrated: '2026-09-03'
 terms:
 - id: kuenstliche-intelligenz
@@ -890,6 +890,45 @@ terms:
   sources:
   - https://joerg-loehr.com/ki-glossar
   updated: '2026-09-03'
+- id: agent-skills
+  category: 4-prompting-and-interaktion-agenten-and-protokolle
+  status: active
+  term_de: Agent Skills
+  term_en: Agent Skills
+  explanation_de: Ordner mit Anleitungen, Skripten und Ressourcen, die ein KI-Agent bei Bedarf lädt, um eine bestimmte Aufgabe zuverlässig zu erledigen.
+  explanation_en: Folders of instructions, scripts, and resources that an AI agent loads on demand to reliably carry out a specific task.
+  context_de: Als offener Standard von vielen Agent-Plattformen unterstützt, sodass Skills einmal geschrieben und plattformübergreifend genutzt werden können.
+  context_en: As an open standard supported by many agent platforms, skills can be written once and reused across platforms.
+  sources:
+  - https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation
+  - https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview
+  updated: '2026-12-01'
+- id: computer-use
+  category: 4-prompting-and-interaktion-agenten-and-protokolle
+  status: active
+  term_de: Computer-Steuerung (Computer Use)
+  term_en: Computer Use
+  explanation_de: 'Fähigkeit eines KI-Agenten, eine grafische Oberfläche wie ein Mensch zu bedienen: Bildschirm erfassen, klicken, tippen und Formulare ausfüllen.'
+  explanation_en: 'The ability of an AI agent to operate a graphical interface like a person: reading the screen, clicking, typing, and filling in forms.'
+  context_de: Ermöglicht Automatisierung auch ohne Schnittstelle, verlangt aber klare Freigaben, weil der Agent Bildschirminhalte sieht und Aktionen auslöst.
+  context_en: Enables automation even where no API exists, but requires clear permissions because the agent sees screen content and triggers actions.
+  sources:
+  - https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/
+  - https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool
+  updated: '2026-12-01'
+- id: elicitation
+  category: 4-prompting-and-interaktion-agenten-and-protokolle
+  status: active
+  term_de: Elicitation (Rückfrage an Nutzer)
+  term_en: Elicitation
+  explanation_de: MCP-Funktion, mit der ein Server während eines laufenden Ablaufs gezielt fehlende Angaben beim Nutzer nachfragt.
+  explanation_en: An MCP feature that lets a server ask the user for missing information while a workflow is running.
+  context_de: Hält den Menschen im Ablauf, statt dass der Agent fehlende Angaben errät.
+  context_en: Keeps the human in the loop instead of having the agent guess missing details.
+  sources:
+  - https://modelcontextprotocol.io/specification/draft/client/elicitation
+  - https://claude.com/resources/articles/skills-over-mcp-tasks-and-more
+  updated: '2026-12-01'
 - id: computer-vision
   category: 5-computer-vision-and-robotik
   status: active
@@ -1264,6 +1303,42 @@ terms:
   sources:
   - https://joerg-loehr.com/ki-glossar
   updated: '2026-09-03'
+- id: grundrechte-folgenabschaetzung
+  category: 6-sicherheit,-ethik-and-recht
+  status: active
+  term_de: Grundrechte-Folgenabschätzung (FRIA)
+  term_en: Fundamental Rights Impact Assessment (FRIA)
+  explanation_de: Prüfung nach Artikel 27 EU AI Act, mit der bestimmte Betreiber von Hochrisiko-KI-Systemen deren Auswirkungen auf Grundrechte bewerten.
+  explanation_en: An assessment under Article 27 of the EU AI Act in which certain deployers of high-risk AI systems evaluate their impact on fundamental rights.
+  context_de: Legt fest, welche Dokumentation Betreiber vor dem Einsatz von Hochrisiko-KI erstellen müssen.
+  context_en: Defines what documentation deployers must prepare before putting high-risk AI into use.
+  sources:
+  - https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act
+  updated: '2026-12-01'
+- id: gpai-systemisches-risiko
+  category: 6-sicherheit,-ethik-and-recht
+  status: active
+  term_de: GPAI-Modell mit systemischem Risiko
+  term_en: GPAI Model with Systemic Risk
+  explanation_de: KI-Modell mit allgemeinem Verwendungszweck, das laut EU AI Act wegen hoher Fähigkeiten zusätzliche Pflichten wie Evaluationen und Risikomanagement erfüllen muss.
+  explanation_en: A general-purpose AI model that, under the EU AI Act, must meet additional obligations such as evaluations and risk management due to its high capabilities.
+  context_de: Betrifft grosse Basismodelle führender Anbieter und bestimmt, wie das EU AI Office sie beaufsichtigt.
+  context_en: Applies to large foundation models from leading providers and shapes how the EU AI Office supervises them.
+  sources:
+  - https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk
+  updated: '2026-12-01'
+- id: zero-data-retention
+  category: 6-sicherheit,-ethik-and-recht
+  status: active
+  term_de: Zero Data Retention (ZDR)
+  term_en: Zero Data Retention (ZDR)
+  explanation_de: Vereinbarung, bei der ein KI-Anbieter Eingaben und Ausgaben nach der Bearbeitung einer Anfrage nicht speichert.
+  explanation_en: An arrangement under which an AI provider does not retain prompts and outputs after processing a request.
+  context_de: Wichtig für sensible Daten und Datenschutz; nicht jedes Modell und nicht jede Funktion ist dafür freigegeben.
+  context_en: Important for sensitive data and privacy; not every model or feature is eligible for it.
+  sources:
+  - https://platform.claude.com/docs/en/build-with-claude/zero-data-retention
+  updated: '2026-12-01'
 - id: industrie-4.0
   category: 7-industrie,-medizin-and-spezifikationen
   status: active
