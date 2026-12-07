@@ -87,5 +87,62 @@
     "bytes": 1467262,
     "duration_seconds": 183,
     "pub_date": "Sun, 29 Nov 2026 17:00:00 +0000"
+  },
+  {
+    "id": "2026-W49",
+    "title": "Week 49 · 30 November – 6 December 2026: AI finds weaknesses in encryption, Anthropic slows down, EU bans nudify apps",
+    "description": "Period: 30 November – 6 December 2026. OpenAI and Anthropic found weaknesses in internet encryption, Anthropic delays training its next model generation, and GPT-6 Astra breaks into a British cyber test network. Plus: the EU bans AI nudify apps, and Switzerland's Federal Council focuses on AI in education and quantum-safe encryption.",
+    "post": "posts/2026-W49.md",
+    "news": [
+      {
+        "region": "global",
+        "title": "OpenAI and Anthropic: AI models find weaknesses in internet encryption",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      },
+      {
+        "region": "global",
+        "title": "Anthropic: training of next model generation postponed",
+        "url": "https://the-decoder.de/anthropic-bremst-eigenes-ki-training-um-mindestens-sechs-wochen-und-fordert-tempolimit-per-gesetz/"
+      },
+      {
+        "region": "global",
+        "title": "OpenAI: AI model disproves the generalized Poincaré conjecture",
+        "url": "https://the-decoder.de/openai-loest-offenbar-ein-mehr-als-hundert-jahre-altes-raetsel-der-mathematik/"
+      },
+      {
+        "region": "global",
+        "title": "United Kingdom: GPT-6 Astra breaks the AI Security Institute's hardest cyber range",
+        "url": "https://the-decoder.de/openais-gpt-6-astra-knackt-schwerstes-cyber-testnetz-des-britischen-ai-security-institute-ohne-menschliche-hilfe/"
+      },
+      {
+        "region": "global",
+        "title": "China: MiniMax M4 runs on domestic chips",
+        "url": "https://the-decoder.de/minimax-m4-neues-offenes-frontier-modell-aus-china-laeuft-auf-huawei-chips/"
+      },
+      {
+        "region": "europa",
+        "title": "EU AI Act: ban on AI nudify apps now applies",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+      },
+      {
+        "region": "schweiz",
+        "title": "Federal Council: AI in education and post-quantum cryptography as 2027 priorities",
+        "url": "https://www.netzwoche.ch/news/2026-12-04/bundesrat-legt-die-digitalen-fokusthemen-fuer-2027-fest"
+      },
+      {
+        "region": "schweiz",
+        "title": "OpenAI: dots now available in Switzerland",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+      },
+      {
+        "region": "schweiz",
+        "title": "FINMA: frontier AI increases cyber risks for the financial sector",
+        "url": "https://www.netzwoche.ch/news/2026-12-02/finma-rechnet-mit-steigenden-cyberrisiken-fuer-den-finanzsektor"
+      }
+    ],
+    "file": "episodes/2026-W49-en.mp3",
+    "bytes": 1379540,
+    "duration_seconds": 172,
+    "pub_date": "Sun, 06 Dec 2026 17:00:00 +0000"
   }
 ]

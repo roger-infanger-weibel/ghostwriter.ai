@@ -9,7 +9,7 @@
     <atom:link href="https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/feed-de.xml" rel="self" type="application/rss+xml"/>
     <description>Dieser Podcast entsteht HOOTL (Human Out of the Loop): automatisierte KI-News-Aggregation – in rund 3 Minuten pro Woche. Der Inhalt wird von KI-Agenten erstellt und von KI-Personen erzählt. Gegliedert: Global / Europa / Schweiz / Neues im Radar.</description>
     <language>de</language>
-    <lastBuildDate>Mon, 30 Nov 2026 04:15:28 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 04:13:46 +0000</lastBuildDate>
     <itunes:subtitle>Die wichtigsten KI-News der Woche – Global, Europa, Schweiz</itunes:subtitle>
     <itunes:summary>Dieser Podcast entsteht HOOTL (Human Out of the Loop): automatisierte KI-News-Aggregation – in rund 3 Minuten pro Woche. Der Inhalt wird von KI-Agenten erstellt und von KI-Personen erzählt. Gegliedert: Global / Europa / Schweiz / Neues im Radar.</itunes:summary>
     <itunes:author>Roger Infanger Weibel</itunes:author>
@@ -26,6 +26,47 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>KW 49 · 30. November – 6. Dezember 2026: KI findet Schwächen in der Verschlüsselung, Anthropic bremst, EU verbietet Nacktbild-Apps</title>
+      <description>Zeitraum: 30. November – 6. Dezember 2026. Die Highlights der Woche in drei Minuten: OpenAI und Anthropic haben Schwächen in der Internet-Verschlüsselung gefunden, Anthropic verschiebt das Training der nächsten Modellgeneration, und GPT-6 Astra knackt ein britisches Cyber-Testnetz. Dazu: Die EU verbietet KI-Nacktbild-Apps, und der Bundesrat setzt auf KI in der Bildung und quantensichere Verschlüsselung.
+
+🌍 Global
+• OpenAI und Anthropic: KI-Modelle finden Schwächen in der Internet-Verschlüsselung
+  https://openai.com/index/joint-statement-recent-advances-cryptography
+• Anthropic: Training der nächsten Modellgeneration verschoben
+  https://the-decoder.de/anthropic-bremst-eigenes-ki-training-um-mindestens-sechs-wochen-und-fordert-tempolimit-per-gesetz/
+• OpenAI: KI-Modell widerlegt verallgemeinerte Poincaré-Vermutung
+  https://the-decoder.de/openai-loest-offenbar-ein-mehr-als-hundert-jahre-altes-raetsel-der-mathematik/
+• Grossbritannien: GPT-6 Astra knackt schwerstes Cyber-Testnetz des AI Security Institute
+  https://the-decoder.de/openais-gpt-6-astra-knackt-schwerstes-cyber-testnetz-des-britischen-ai-security-institute-ohne-menschliche-hilfe/
+• China: MiniMax M4 läuft auf heimischen Chips
+  https://the-decoder.de/minimax-m4-neues-offenes-frontier-modell-aus-china-laeuft-auf-huawei-chips/
+
+🇪🇺 Europa
+• EU AI Act: Verbot von KI-Nacktbild-Apps gilt ab sofort
+  https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply
+
+🇨🇭 Schweiz
+• Bundesrat: KI in der Bildung und Post-Quanten-Kryptografie als Schwerpunkte 2027
+  https://www.netzwoche.ch/news/2026-12-04/bundesrat-legt-die-digitalen-fokusthemen-fuer-2027-fest
+• OpenAI: Dots jetzt auch in der Schweiz verfügbar
+  https://openai.com/index/bringing-dots-to-more-people-in-chatgpt
+• Finma: Frontier-KI verschärft Cyberrisiken für den Finanzplatz
+  https://www.netzwoche.ch/news/2026-12-02/finma-rechnet-mit-steigenden-cyberrisiken-fuer-den-finanzsektor
+
+🤖 Recherchiert und geschrieben von KI-Agenten, gesprochen von KI-Stimmen (HOOTL – Human Out of the Loop).
+
+📄 Ausführliche Shownotes: https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W49.md
+🔎 Alle durchsuchten Quellen: https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/SOURCES.md</description>
+      <content:encoded><![CDATA[<p>Zeitraum: 30. November – 6. Dezember 2026. Die Highlights der Woche in drei Minuten: OpenAI und Anthropic haben Schwächen in der Internet-Verschlüsselung gefunden, Anthropic verschiebt das Training der nächsten Modellgeneration, und GPT-6 Astra knackt ein britisches Cyber-Testnetz. Dazu: Die EU verbietet KI-Nacktbild-Apps, und der Bundesrat setzt auf KI in der Bildung und quantensichere Verschlüsselung.</p><p><b>🌍 Global</b></p><ul><li><a href="https://openai.com/index/joint-statement-recent-advances-cryptography">OpenAI und Anthropic: KI-Modelle finden Schwächen in der Internet-Verschlüsselung</a></li><li><a href="https://the-decoder.de/anthropic-bremst-eigenes-ki-training-um-mindestens-sechs-wochen-und-fordert-tempolimit-per-gesetz/">Anthropic: Training der nächsten Modellgeneration verschoben</a></li><li><a href="https://the-decoder.de/openai-loest-offenbar-ein-mehr-als-hundert-jahre-altes-raetsel-der-mathematik/">OpenAI: KI-Modell widerlegt verallgemeinerte Poincaré-Vermutung</a></li><li><a href="https://the-decoder.de/openais-gpt-6-astra-knackt-schwerstes-cyber-testnetz-des-britischen-ai-security-institute-ohne-menschliche-hilfe/">Grossbritannien: GPT-6 Astra knackt schwerstes Cyber-Testnetz des AI Security Institute</a></li><li><a href="https://the-decoder.de/minimax-m4-neues-offenes-frontier-modell-aus-china-laeuft-auf-huawei-chips/">China: MiniMax M4 läuft auf heimischen Chips</a></li></ul><p><b>🇪🇺 Europa</b></p><ul><li><a href="https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply">EU AI Act: Verbot von KI-Nacktbild-Apps gilt ab sofort</a></li></ul><p><b>🇨🇭 Schweiz</b></p><ul><li><a href="https://www.netzwoche.ch/news/2026-12-04/bundesrat-legt-die-digitalen-fokusthemen-fuer-2027-fest">Bundesrat: KI in der Bildung und Post-Quanten-Kryptografie als Schwerpunkte 2027</a></li><li><a href="https://openai.com/index/bringing-dots-to-more-people-in-chatgpt">OpenAI: Dots jetzt auch in der Schweiz verfügbar</a></li><li><a href="https://www.netzwoche.ch/news/2026-12-02/finma-rechnet-mit-steigenden-cyberrisiken-fuer-den-finanzsektor">Finma: Frontier-KI verschärft Cyberrisiken für den Finanzplatz</a></li></ul><p>🤖 Recherchiert und geschrieben von KI-Agenten, gesprochen von KI-Stimmen (HOOTL – Human Out of the Loop).</p><p>📄 <a href="https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W49.md">Ausführliche Shownotes</a><br>🔎 <a href="https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/SOURCES.md">Alle durchsuchten Quellen</a></p>]]></content:encoded>
+      <link>https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W49.md</link>
+      <guid isPermaLink="false">ghostwriter-ai-2026-W49</guid>
+      <pubDate>Sun, 06 Dec 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/episodes/2026-W49-de.mp3?v=1382636" length="1382636" type="audio/mpeg"/>
+      <itunes:duration>00:02:53</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>KW 48 · 23.–29. November 2026: Claude-Server mit Skills, Proteine aus GPT-6, Phishing mit Claude-Abos</title>
       <description>Zeitraum: 23.–29. November 2026. MCP-Server können Claude jetzt Skills mitgeben, GPT-6 entwirft neue Proteine, und OpenAI und Cisco schützen Linux-Systeme bis zum Patch. Dazu: Das britische Parlament will einen ungeschwärzten Sicherheitsbericht von Anthropic, und die Kantonspolizei Zürich warnt vor Phishing mit Claude-Abos.

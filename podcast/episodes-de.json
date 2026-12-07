@@ -87,5 +87,62 @@
     "bytes": 1562866,
     "duration_seconds": 195,
     "pub_date": "Sun, 29 Nov 2026 17:00:00 +0000"
+  },
+  {
+    "id": "2026-W49",
+    "title": "KW 49 · 30. November – 6. Dezember 2026: KI findet Schwächen in der Verschlüsselung, Anthropic bremst, EU verbietet Nacktbild-Apps",
+    "description": "Zeitraum: 30. November – 6. Dezember 2026. Die Highlights der Woche in drei Minuten: OpenAI und Anthropic haben Schwächen in der Internet-Verschlüsselung gefunden, Anthropic verschiebt das Training der nächsten Modellgeneration, und GPT-6 Astra knackt ein britisches Cyber-Testnetz. Dazu: Die EU verbietet KI-Nacktbild-Apps, und der Bundesrat setzt auf KI in der Bildung und quantensichere Verschlüsselung.",
+    "post": "posts/2026-W49.md",
+    "news": [
+      {
+        "region": "global",
+        "title": "OpenAI und Anthropic: KI-Modelle finden Schwächen in der Internet-Verschlüsselung",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      },
+      {
+        "region": "global",
+        "title": "Anthropic: Training der nächsten Modellgeneration verschoben",
+        "url": "https://the-decoder.de/anthropic-bremst-eigenes-ki-training-um-mindestens-sechs-wochen-und-fordert-tempolimit-per-gesetz/"
+      },
+      {
+        "region": "global",
+        "title": "OpenAI: KI-Modell widerlegt verallgemeinerte Poincaré-Vermutung",
+        "url": "https://the-decoder.de/openai-loest-offenbar-ein-mehr-als-hundert-jahre-altes-raetsel-der-mathematik/"
+      },
+      {
+        "region": "global",
+        "title": "Grossbritannien: GPT-6 Astra knackt schwerstes Cyber-Testnetz des AI Security Institute",
+        "url": "https://the-decoder.de/openais-gpt-6-astra-knackt-schwerstes-cyber-testnetz-des-britischen-ai-security-institute-ohne-menschliche-hilfe/"
+      },
+      {
+        "region": "global",
+        "title": "China: MiniMax M4 läuft auf heimischen Chips",
+        "url": "https://the-decoder.de/minimax-m4-neues-offenes-frontier-modell-aus-china-laeuft-auf-huawei-chips/"
+      },
+      {
+        "region": "europa",
+        "title": "EU AI Act: Verbot von KI-Nacktbild-Apps gilt ab sofort",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+      },
+      {
+        "region": "schweiz",
+        "title": "Bundesrat: KI in der Bildung und Post-Quanten-Kryptografie als Schwerpunkte 2027",
+        "url": "https://www.netzwoche.ch/news/2026-12-04/bundesrat-legt-die-digitalen-fokusthemen-fuer-2027-fest"
+      },
+      {
+        "region": "schweiz",
+        "title": "OpenAI: Dots jetzt auch in der Schweiz verfügbar",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+      },
+      {
+        "region": "schweiz",
+        "title": "Finma: Frontier-KI verschärft Cyberrisiken für den Finanzplatz",
+        "url": "https://www.netzwoche.ch/news/2026-12-02/finma-rechnet-mit-steigenden-cyberrisiken-fuer-den-finanzsektor"
+      }
+    ],
+    "file": "episodes/2026-W49-de.mp3",
+    "bytes": 1382636,
+    "duration_seconds": 173,
+    "pub_date": "Sun, 06 Dec 2026 17:00:00 +0000"
   }
 ]

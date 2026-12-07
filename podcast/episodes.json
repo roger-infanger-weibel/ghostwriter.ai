@@ -207,5 +207,62 @@
     "bytes": 1593602,
     "duration_seconds": 199,
     "pub_date": "Sun, 29 Nov 2026 17:00:00 +0000"
+  },
+  {
+    "id": "2026-W49",
+    "title": "KW 49 · 30. November – 6. Dezember 2026: KI findet Schwäche i dr Verschlüsselig, Anthropic bremst, EU verbietet Nacktbild-Apps",
+    "description": "Zitruum: 30. November – 6. Dezember 2026. D Highlights vo de Wuche i drei Minute: OpenAI u Anthropic hei Schwäche i dr Internet-Verschlüsselig gfunde, Anthropic verschiebt ds Training vo dr nächschte Modäll-Generation, u GPT-sächs Astra knackt es britisches Cyber-Testnetz. Dezue: d EU verbietet KI-Nacktbild-Apps, u dr Bundesrat setzt uf KI i dr Bildig u quantesicheri Verschlüsselig.",
+    "post": "posts/2026-W49.md",
+    "news": [
+      {
+        "region": "global",
+        "title": "OpenAI u Anthropic: KI-Modäll finde Schwäche i dr Internet-Verschlüsselig",
+        "url": "https://openai.com/index/joint-statement-recent-advances-cryptography"
+      },
+      {
+        "region": "global",
+        "title": "Anthropic: Training vo dr nächschte Modäll-Generation verschobe",
+        "url": "https://the-decoder.de/anthropic-bremst-eigenes-ki-training-um-mindestens-sechs-wochen-und-fordert-tempolimit-per-gesetz/"
+      },
+      {
+        "region": "global",
+        "title": "OpenAI: KI-Modäll widerleit di verallgemeineret Poincaré-Vermuetig",
+        "url": "https://the-decoder.de/openai-loest-offenbar-ein-mehr-als-hundert-jahre-altes-raetsel-der-mathematik/"
+      },
+      {
+        "region": "global",
+        "title": "Grossbritannie: GPT-6 Astra knackt ds schwärschte Cyber-Testnetz vom AI Security Institute",
+        "url": "https://the-decoder.de/openais-gpt-6-astra-knackt-schwerstes-cyber-testnetz-des-britischen-ai-security-institute-ohne-menschliche-hilfe/"
+      },
+      {
+        "region": "global",
+        "title": "China: MiniMax M4 louft uf einheimische Chips",
+        "url": "https://the-decoder.de/minimax-m4-neues-offenes-frontier-modell-aus-china-laeuft-auf-huawei-chips/"
+      },
+      {
+        "region": "europa",
+        "title": "EU AI Act: Verbot vo KI-Nacktbild-Apps giut ab sofort",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/eu-ban-ai-nudification-apps-starts-apply"
+      },
+      {
+        "region": "schweiz",
+        "title": "Bundesrat: KI i dr Bildig u Post-Quante-Kryptografie als Schwärpunkt 2027",
+        "url": "https://www.netzwoche.ch/news/2026-12-04/bundesrat-legt-die-digitalen-fokusthemen-fuer-2027-fest"
+      },
+      {
+        "region": "schweiz",
+        "title": "OpenAI: Dots jitz ou i dr Schwiz verfüegbar",
+        "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+      },
+      {
+        "region": "schweiz",
+        "title": "Finma: Frontier-KI verschärft Cyberrisike für e Finanzplatz",
+        "url": "https://www.netzwoche.ch/news/2026-12-02/finma-rechnet-mit-steigenden-cyberrisiken-fuer-den-finanzsektor"
+      }
+    ],
+    "file": "episodes/2026-W49.mp3",
+    "bytes": 1473078,
+    "duration_seconds": 184,
+    "pub_date": "Sun, 06 Dec 2026 17:00:00 +0000"
   }
 ]
