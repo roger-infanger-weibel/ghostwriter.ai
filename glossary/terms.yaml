@@ -1,5 +1,5 @@
 schema_version: 1
-last_rendered: '2026-12-01'
+last_rendered: '2026-12-08'
 last_migrated: '2026-09-03'
 terms:
 - id: kuenstliche-intelligenz
@@ -488,6 +488,44 @@ terms:
   sources:
   - https://mistral.ai/news/timestral
   updated: '2026-11-01'
+- id: large-quantitative-model
+  category: 2-technik,-architektur-and-sprachverarbeitung-nlp
+  status: active
+  term_de: Grosses quantitatives Modell (LQM)
+  term_en: Large Quantitative Model (LQM)
+  explanation_de: KI-Modell, das statt mit Text mit physikalischen, chemischen und mathematischen Gleichungen und Messdaten trainiert wird, um reale Systeme präzise zu simulieren.
+  explanation_en: An AI model trained on physical, chemical, and mathematical equations and measured data instead of text, in order to simulate real-world systems precisely.
+  context_de: Ergänzt Sprachmodelle dort, wo exakte Zahlen zählen, etwa in Wirkstoffforschung, Materialentwicklung oder Finanzen; der Begriff wird bisher vor allem von SandboxAQ geprägt.
+  context_en: Complements language models where exact numbers matter, such as drug discovery, materials research, or finance; the term is so far coined mainly by SandboxAQ.
+  sources:
+  - https://www.sandboxaq.com/lqm
+  - https://huggingface.co/SandboxAQ
+  updated: '2026-12-08'
+- id: weltmodell
+  category: 2-technik,-architektur-and-sprachverarbeitung-nlp
+  status: active
+  term_de: Weltmodell
+  term_en: World Model
+  explanation_de: KI-Modell, das ein internes Abbild seiner Umgebung lernt und vorhersagt, wie sich diese durch eine bestimmte Handlung verändert.
+  explanation_en: An AI model that learns an internal representation of its environment and predicts how it will change in response to a given action.
+  context_de: Gilt als Grundlage für Roboter und Agenten, die planen statt nur Text fortzusetzen; die genaue Definition ist in der Forschung noch umstritten.
+  context_en: Seen as a foundation for robots and agents that plan rather than just continue text; the exact definition is still debated in research.
+  sources:
+  - https://arxiv.org/abs/1803.10122
+  updated: '2026-12-08'
+- id: kleines-sprachmodell
+  category: 2-technik,-architektur-and-sprachverarbeitung-nlp
+  status: active
+  term_de: Kleines Sprachmodell (SLM)
+  term_en: Small Language Model (SLM)
+  explanation_de: Sprachmodell mit vergleichsweise wenigen Parametern, das auf einem Laptop, Smartphone oder einzelnen Server laufen kann.
+  explanation_en: A language model with relatively few parameters that can run on a laptop, smartphone, or single server.
+  context_de: Günstiger, schneller und datenschutzfreundlicher als grosse Modelle und für viele klar umrissene Agenten-Aufgaben ausreichend.
+  context_en: Cheaper, faster, and more privacy-friendly than large models, and sufficient for many well-defined agent tasks.
+  sources:
+  - https://arxiv.org/abs/2506.02153
+  - https://huggingface.co/blog/smollm
+  updated: '2026-12-08'
 - id: pre-training
   category: 3-training,-anpassung-and-daten
   status: active
@@ -929,6 +967,18 @@ terms:
   - https://modelcontextprotocol.io/specification/draft/client/elicitation
   - https://claude.com/resources/articles/skills-over-mcp-tasks-and-more
   updated: '2026-12-01'
+- id: large-action-model
+  category: 4-prompting-and-interaktion-agenten-and-protokolle
+  status: active
+  term_de: Grosses Aktionsmodell (LAM)
+  term_en: Large Action Model (LAM)
+  explanation_de: Modell, das Nutzerwünsche nicht nur beantwortet, sondern in konkrete Handlungsschritte in Software, Apps oder Webseiten übersetzt und ausführt.
+  explanation_en: A model that does not just answer user requests but translates them into concrete action steps in software, apps, or websites and executes them.
+  context_de: Beschreibt den Schritt vom Chatbot zum handelnden Agenten und ist eng mit Computer Use und Function Calling verwandt.
+  context_en: Describes the step from chatbot to acting agent and is closely related to computer use and function calling.
+  sources:
+  - https://arxiv.org/abs/2412.10047
+  updated: '2026-12-08'
 - id: computer-vision
   category: 5-computer-vision-and-robotik
   status: active
@@ -1103,6 +1153,18 @@ terms:
   sources:
   - https://digitalzentrum-berlin.de/blog/ki-glossar
   updated: '2026-09-03'
+- id: large-behavior-model
+  category: 5-computer-vision-and-robotik
+  status: active
+  term_de: Grosses Verhaltensmodell (LBM)
+  term_en: Large Behavior Model (LBM)
+  explanation_de: Robotik-Basismodell, das aus vielen menschlichen Vorführungen lernt und Kamerabilder, Körpersensorik und Sprachbefehle direkt in Roboterbewegungen umsetzt.
+  explanation_en: A robotics foundation model that learns from many human demonstrations and turns camera images, body sensing, and language commands directly into robot movements.
+  context_de: Soll Robotern neue Fertigkeiten mit wenigen Vorführungen beibringen, ähnlich wie Sprachmodelle neue Aufgaben mit wenigen Beispielen lernen.
+  context_en: Aims to teach robots new skills from only a few demonstrations, similar to how language models learn new tasks from a few examples.
+  sources:
+  - https://arxiv.org/abs/2507.05331
+  updated: '2026-12-08'
 - id: eu-ai-act
   category: 6-sicherheit,-ethik-and-recht
   status: active
