@@ -1,6 +1,6 @@
 # AI Glossary
 
-Generated from glossary/terms.yaml – as of 2026-12-01.  
+Generated from glossary/terms.yaml – as of 2026-12-08.  
 Changes please via PR in the repo, not directly in the Wiki.
 
 ## 1. Fundamentals & Core Concepts
@@ -83,6 +83,9 @@ graph LR
 | Text-to-Speech (TTS) | Sprachsynthese (Text-to-Speech) | A method that turns written text into spoken language, today mostly using neural models. | The basis for voice assistants, read-aloud features, and voice agents. | [1](https://ai.google.dev/gemini-api/docs/changelog) |
 | Open-Weight Model | Offenes Sprachmodell (Open-Weight) | A language model whose trained parameters are publicly downloadable, so it can be self-hosted or adapted. | Enables data sovereignty and customization, for example with the Swiss model Apertus. | [1](https://www.swissinfo.ch/eng/swiss-ai/one-year-on-has-swiss-ai-model-apertus-lived-up-to-the-hype/91984276) |
 | Time Series Foundation Model | Zeitreihen-Basismodell | A pretrained model that forecasts time-dependent measurement series without needing to be retrained for each individual data series. | Enables forecasts such as utilization or demand with little effort and serves as a baseline for custom forecasting models. | [1](https://mistral.ai/news/timestral) |
+| Large Quantitative Model (LQM) | Grosses quantitatives Modell (LQM) | An AI model trained on physical, chemical, and mathematical equations and measured data instead of text, in order to simulate real-world systems precisely. | Complements language models where exact numbers matter, such as drug discovery, materials research, or finance; the term is so far coined mainly by SandboxAQ. | [1](https://www.sandboxaq.com/lqm), [2](https://huggingface.co/SandboxAQ) |
+| World Model | Weltmodell | An AI model that learns an internal representation of its environment and predicts how it will change in response to a given action. | Seen as a foundation for robots and agents that plan rather than just continue text; the exact definition is still debated in research. | [1](https://arxiv.org/abs/1803.10122) |
+| Small Language Model (SLM) | Kleines Sprachmodell (SLM) | A language model with relatively few parameters that can run on a laptop, smartphone, or single server. | Cheaper, faster, and more privacy-friendly than large models, and sufficient for many well-defined agent tasks. | [1](https://arxiv.org/abs/2506.02153), [2](https://huggingface.co/blog/smollm) |
 
 ## 3. Training, Fine-Tuning & Data
 
@@ -159,6 +162,7 @@ graph TD
 | Agent Skills | Agent Skills | Folders of instructions, scripts, and resources that an AI agent loads on demand to reliably carry out a specific task. | As an open standard supported by many agent platforms, skills can be written once and reused across platforms. | [1](https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation), [2](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) |
 | Computer Use | Computer-Steuerung (Computer Use) | The ability of an AI agent to operate a graphical interface like a person: reading the screen, clicking, typing, and filling in forms. | Enables automation even where no API exists, but requires clear permissions because the agent sees screen content and triggers actions. | [1](https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/), [2](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) |
 | Elicitation | Elicitation (Rückfrage an Nutzer) | An MCP feature that lets a server ask the user for missing information while a workflow is running. | Keeps the human in the loop instead of having the agent guess missing details. | [1](https://modelcontextprotocol.io/specification/draft/client/elicitation), [2](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) |
+| Large Action Model (LAM) | Grosses Aktionsmodell (LAM) | A model that does not just answer user requests but translates them into concrete action steps in software, apps, or websites and executes them. | Describes the step from chatbot to acting agent and is closely related to computer use and function calling. | [1](https://arxiv.org/abs/2412.10047) |
 
 ## 5. Computer Vision & Robotics
 
@@ -194,6 +198,7 @@ graph LR
 | Physical AI | Physische KI | The stage at which software intelligence and hardware motor skills fully merge. | Lets robots perform real-world tasks autonomously and safely. | [1](https://joerg-loehr.com/ki-glossar) |
 | Cobots | Kollaborative Roboter | AI-controlled robots designed specifically to work directly alongside humans. | Unlike isolated industrial robots, these are meant to share the same workspace. | – |
 | Facial Recognition | Gesichtserkennung | A computer-vision technology that identifies and verifies faces in images or video. | Used in security systems, smartphones, and social media. | [1](https://digitalzentrum-berlin.de/blog/ki-glossar) |
+| Large Behavior Model (LBM) | Grosses Verhaltensmodell (LBM) | A robotics foundation model that learns from many human demonstrations and turns camera images, body sensing, and language commands directly into robot movements. | Aims to teach robots new skills from only a few demonstrations, similar to how language models learn new tasks from a few examples. | [1](https://arxiv.org/abs/2507.05331) |
 
 ## 6. Security, Ethics & Law
 

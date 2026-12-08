@@ -1,6 +1,6 @@
 # KI-Glossar
 
-Generiert aus glossary/terms.yaml – Stand 2026-12-01.  
+Generiert aus glossary/terms.yaml – Stand 2026-12-08.  
 Änderungen bitte per PR im Repo, nicht direkt im Wiki.
 
 ## 1. Grundlagen & Kernkonzepte
@@ -83,6 +83,9 @@ graph LR
 | Sprachsynthese (Text-to-Speech) | Text-to-Speech (TTS) | Ein Verfahren, das geschriebenen Text in gesprochene Sprache umwandelt, heute meist mit neuronalen Modellen. | Grundlage für Sprachassistenten, Vorlesefunktionen und Voice-Agenten. | [1](https://ai.google.dev/gemini-api/docs/changelog) |
 | Offenes Sprachmodell (Open-Weight) | Open-Weight Model | Ein Sprachmodell, dessen trainierte Parameter öffentlich herunterladbar sind und das sich selbst betreiben oder anpassen lässt. | Ermöglicht Datenhoheit und Anpassung, etwa beim Schweizer Modell Apertus. | [1](https://www.swissinfo.ch/eng/swiss-ai/one-year-on-has-swiss-ai-model-apertus-lived-up-to-the-hype/91984276) |
 | Zeitreihen-Basismodell | Time Series Foundation Model | Ein vortrainiertes Modell, das Prognosen für zeitabhängige Messreihen erstellt, ohne dass es für jede Datenreihe neu trainiert werden muss. | Erlaubt Vorhersagen etwa zu Auslastung oder Nachfrage mit kleinem Aufwand und dient als Vergleichsbasis für eigene Prognosemodelle. | [1](https://mistral.ai/news/timestral) |
+| Grosses quantitatives Modell (LQM) | Large Quantitative Model (LQM) | KI-Modell, das statt mit Text mit physikalischen, chemischen und mathematischen Gleichungen und Messdaten trainiert wird, um reale Systeme präzise zu simulieren. | Ergänzt Sprachmodelle dort, wo exakte Zahlen zählen, etwa in Wirkstoffforschung, Materialentwicklung oder Finanzen; der Begriff wird bisher vor allem von SandboxAQ geprägt. | [1](https://www.sandboxaq.com/lqm), [2](https://huggingface.co/SandboxAQ) |
+| Weltmodell | World Model | KI-Modell, das ein internes Abbild seiner Umgebung lernt und vorhersagt, wie sich diese durch eine bestimmte Handlung verändert. | Gilt als Grundlage für Roboter und Agenten, die planen statt nur Text fortzusetzen; die genaue Definition ist in der Forschung noch umstritten. | [1](https://arxiv.org/abs/1803.10122) |
+| Kleines Sprachmodell (SLM) | Small Language Model (SLM) | Sprachmodell mit vergleichsweise wenigen Parametern, das auf einem Laptop, Smartphone oder einzelnen Server laufen kann. | Günstiger, schneller und datenschutzfreundlicher als grosse Modelle und für viele klar umrissene Agenten-Aufgaben ausreichend. | [1](https://arxiv.org/abs/2506.02153), [2](https://huggingface.co/blog/smollm) |
 
 ## 3. Training, Anpassung & Daten
 
@@ -159,6 +162,7 @@ graph TD
 | Agent Skills | Agent Skills | Ordner mit Anleitungen, Skripten und Ressourcen, die ein KI-Agent bei Bedarf lädt, um eine bestimmte Aufgabe zuverlässig zu erledigen. | Als offener Standard von vielen Agent-Plattformen unterstützt, sodass Skills einmal geschrieben und plattformübergreifend genutzt werden können. | [1](https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation), [2](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview) |
 | Computer-Steuerung (Computer Use) | Computer Use | Fähigkeit eines KI-Agenten, eine grafische Oberfläche wie ein Mensch zu bedienen: Bildschirm erfassen, klicken, tippen und Formulare ausfüllen. | Ermöglicht Automatisierung auch ohne Schnittstelle, verlangt aber klare Freigaben, weil der Agent Bildschirminhalte sieht und Aktionen auslöst. | [1](https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/), [2](https://platform.claude.com/docs/en/agents-and-tools/tool-use/computer-use-tool) |
 | Elicitation (Rückfrage an Nutzer) | Elicitation | MCP-Funktion, mit der ein Server während eines laufenden Ablaufs gezielt fehlende Angaben beim Nutzer nachfragt. | Hält den Menschen im Ablauf, statt dass der Agent fehlende Angaben errät. | [1](https://modelcontextprotocol.io/specification/draft/client/elicitation), [2](https://claude.com/resources/articles/skills-over-mcp-tasks-and-more) |
+| Grosses Aktionsmodell (LAM) | Large Action Model (LAM) | Modell, das Nutzerwünsche nicht nur beantwortet, sondern in konkrete Handlungsschritte in Software, Apps oder Webseiten übersetzt und ausführt. | Beschreibt den Schritt vom Chatbot zum handelnden Agenten und ist eng mit Computer Use und Function Calling verwandt. | [1](https://arxiv.org/abs/2412.10047) |
 
 ## 5. Computer Vision & Robotik
 
@@ -194,6 +198,7 @@ graph LR
 | Physische KI | Physical AI | Das Stadium, in dem Software-Intelligenz und Hardware-Motorik vollständig miteinander verschmelzen. | Ermöglicht es Robotern, reale Aufgaben in der physischen Welt autonom und sicher auszuführen. | [1](https://joerg-loehr.com/ki-glossar) |
 | Kollaborative Roboter | Cobots | KI-gesteuerte Roboter, die speziell für die direkte Zusammenarbeit mit Menschen konzipiert sind. | Im Gegensatz zu isolierten Industrierobotern sind diese für die Interaktion im selben Arbeitsbereich gedacht. | – |
 | Gesichtserkennung | Facial Recognition | Eine Technologie der Computer Vision, die Gesichter in Bildern oder Videos identifiziert und verifiziert. | Findet Anwendung in Sicherheitssystemen, Smartphones und sozialen Medien. | [1](https://digitalzentrum-berlin.de/blog/ki-glossar) |
+| Grosses Verhaltensmodell (LBM) | Large Behavior Model (LBM) | Robotik-Basismodell, das aus vielen menschlichen Vorführungen lernt und Kamerabilder, Körpersensorik und Sprachbefehle direkt in Roboterbewegungen umsetzt. | Soll Robotern neue Fertigkeiten mit wenigen Vorführungen beibringen, ähnlich wie Sprachmodelle neue Aufgaben mit wenigen Beispielen lernen. | [1](https://arxiv.org/abs/2507.05331) |
 
 ## 6. Sicherheit, Ethik & Recht
 
