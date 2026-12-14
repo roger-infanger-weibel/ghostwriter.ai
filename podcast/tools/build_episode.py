@@ -57,6 +57,8 @@ LANG = "be"
 SAMPLE_RATE = 24000
 WEEK_RE = re.compile(r"^\d{4}-W\d{2}$")
 TURN_RE = re.compile(r"^(?P<speaker>[^\s:\[\]]+)\s*(?:\[(?P<style>[^\]]+)\])?\s*:\s*(?P<text>.*)$")
+# Eigene Zeile «[Pause]» im Skript = kurze Pause vor dem nächsten Thema (siehe tts.topic_pause)
+PAUSE_RE = re.compile(r"^\[\s*pause\s*\]$", re.IGNORECASE)
 
 
 # ---------------------------------------------------------------- Sprache
@@ -99,9 +101,13 @@ def parse_script(path: Path, speaker_names: list[str]) -> tuple[dict, list[dict]
             raise ValueError(f"{path.name}: Frontmatter-Feld '{key}' fehlt")
 
     turns: list[dict] = []
+    pause_next = False
     for lineno, line in enumerate(body.splitlines(), 1):
         s = line.strip()
         if not s or s.startswith("#") or s.startswith("<!--"):
+            continue
+        if PAUSE_RE.match(s):
+            pause_next = bool(turns)  # Pause vor der ersten Zeile ist sinnlos
             continue
         s = s.replace("**", "")
         m = TURN_RE.match(s)
@@ -110,7 +116,9 @@ def parse_script(path: Path, speaker_names: list[str]) -> tuple[dict, list[dict]
                 "speaker": m.group("speaker"),
                 "style": (m.group("style") or "").strip(),
                 "text": m.group("text").strip(),
+                "pause": pause_next,
             })
+            pause_next = False
         elif turns:
             turns[-1]["text"] += " " + s  # Fortsetzungszeile
         else:
@@ -186,7 +194,10 @@ def synthesize(chunk: list[dict], cfg: dict, api_key: str | None) -> bytes:
         style = t["style"] or default_style.get(t["speaker"], "")
         if style:
             ann["style"] = style
-        content.append({"type": "text", "text": t["text"], "annotations": [ann]})
+        text = t["text"]
+        if t.get("pause") and tts.get("topic_pause"):
+            text = f'{tts["topic_pause"]} {text}'
+        content.append({"type": "text", "text": text, "annotations": [ann]})
     body = {
         "model": tts["model"],
         "input": [{"type": "user_input", "content": content}],
@@ -331,7 +342,8 @@ def build(week: str, cfg: dict, api_key: str | None, dry_run: bool,
     chunks = chunk_turns(turns, int(cfg["tts"]["max_chars_per_request"]))
     chars = sum(len(t["text"]) for t in turns)
     print(f"{episode_title(week, meta['title'])} | {pub_date(week)}")
-    print(f"{week}: {len(turns)} Wortmeldungen, {chars} Zeichen, {len(chunks)} API-Aufrufe")
+    pauses = sum(1 for t in turns if t.get("pause"))
+    print(f"{week}: {len(turns)} Wortmeldungen, {pauses} Themen-Pausen, {chars} Zeichen, {len(chunks)} API-Aufrufe")
     check_length(chars, cfg)
     intro = load_intro(cfg)
     if dry_run:

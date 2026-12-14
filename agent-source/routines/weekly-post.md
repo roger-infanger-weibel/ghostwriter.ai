@@ -175,7 +175,10 @@ news:                     # Shownotes: jede Meldung des Posts, gleiche Reihenfol
 ---
 
 Lena: Grüessech u willkomme bim KI-Radar, Kalenderwuche ...
-Marc: ...
+Marc: <erste Meldung> ...
+Lena: ...
+[Pause]
+Marc: <nächste Meldung> ...
 ```
 
 **Regeln:**
@@ -209,6 +212,10 @@ Marc: ...
 - **Kein Name «Roger»** im gesprochenen Text – weder in Begrüssung, Abschluss noch sonst im Skript
   (auch nicht «Rogers KI-Radar»; der Podcast heisst gesprochen nur «KI-Radar»).
 - Reihenfolge fix: Intro → Global → Europa → Schweiz → Auf dem Radar (optional) → Abschluss.
+- **Pause zwischen Themen:** Vor jedem neuen Thema (jede neue Meldung, jeder Wechsel der Region,
+  vor «Auf dem Radar» und vor dem Abschluss) eine eigene Zeile `[Pause]` setzen – nicht nach dem
+  Intro-Hinweis vor der ersten Meldung, nicht innerhalb einer Meldung. `build_episode.py` macht daraus
+  eine kurze Sprechpause (`tts.topic_pause` in `show.yaml`); der Dry-Run zeigt die Zahl der Themen-Pausen.
 - Sprecher `Lena` und `Marc`, jede Zeile beginnt mit `Lena:` oder `Marc:`. Optional Stil in eckigen Klammern: `Marc [überrascht]: ...`. Kurze, abwechselnde Wortmeldungen, kein Smalltalk.
 - **Inhalt nur aus dem Post.** Keine zusätzlichen Fakten, Zahlen oder Wertungen, keine Superlative.
 - **Fürs Ohr schreiben:** Zahlen und Versionen ausschreiben (Schweizerdeutsch-Fassung im Berner Dialekt) («Fable foif Punkt zwöi», «foifefüfzg Millione Franke»). Keine URLs, kein Markdown, keine Klammern, keine Code-Bezeichner.
@@ -310,6 +317,7 @@ Details
 - [ ] Umfang: Global ≤ 5 (Werkzeuge ≤ 4, Weltweit 1–2 wenn vorhanden), Europa ≤ 3, Schweiz ≤ 3
 - [ ] Keine Spekulationen, nur Fakten mit Links
 - [ ] Podcast-Skript `podcast/scripts/YYYY-Www.md` mit Frontmatter (`title`, `description`)
+- [ ] Zwischen den Themen je eine Zeile `[Pause]`
 - [ ] Jede Skriptzeile beginnt mit `Lena:` oder `Marc:`, Zahlen ausgeschrieben, keine URLs
 - [ ] Drei Skripte (be, de, en) mit gleichem Inhalt
 - [ ] Pro Sprache MP3, Episodenliste und Feed im Commit – oder Fehlergrund in der Commit-Message
