@@ -129,15 +129,13 @@ def parse_script(path: Path, speaker_names: list[str]) -> tuple[dict, list[dict]
     return meta, turns
 
 
-def chunk_turns(turns: list[dict], max_chars: int, split_topics: bool = False) -> list[list[dict]]:
-    """Teilt das Skript in API-Aufrufe. Mit split_topics beginnt bei jeder «[Pause]» ein neuer
-    Aufruf, damit der Themen-Trenner exakt an der Grenze sitzt."""
+def chunk_turns(turns: list[dict], max_chars: int) -> list[list[dict]]:
     chunks: list[list[dict]] = []
     cur: list[dict] = []
     size = 0
     for t in turns:
         n = len(t["text"])
-        if cur and (size + n > max_chars or (split_topics and t.get("pause"))):
+        if cur and size + n > max_chars:
             chunks.append(cur)
             cur, size = [], 0
         cur.append(t)
@@ -197,7 +195,7 @@ def synthesize(chunk: list[dict], cfg: dict, api_key: str | None) -> bytes:
         if style:
             ann["style"] = style
         text = t["text"]
-        if t.get("pause") and tts.get("topic_pause") and t is not chunk[0]:
+        if t.get("pause") and tts.get("topic_pause"):
             text = f'{tts["topic_pause"]} {text}'
         content.append({"type": "text", "text": text, "annotations": [ann]})
     body = {
@@ -347,7 +345,7 @@ def load_separator(cfg: dict) -> bytes:
     return _to_pcm(path.read_bytes())
 
 
-def _silences(pcm: bytes, min_s: float) -> list[tuple[int, int]]:
+def _silences(pcm: bytes, min_s: float = 0.15) -> list[tuple[int, int]]:
     """Stille Abschnitte (Start, Ende in Samples) ab min_s Sekunden, ohne Anfang und Ende des Audios."""
     import array
     a = array.array("h", pcm)
@@ -361,33 +359,78 @@ def _silences(pcm: bytes, min_s: float) -> list[tuple[int, int]]:
             if start > 0 and i - start >= min_s * SAMPLE_RATE:
                 runs.append((start, i))
             start = None
-    return runs  # Stille am Ende (start offen) wird bewusst ignoriert
+    return runs
 
 
 def topic_break(sep: bytes, before: float = 0.35, after: float = 0.3) -> bytes:
-    """Stille + Ping + Stille, zusammen mind. 1,5 s."""
+    """Stille + Ping + Stille, zusammen ca. 1,9 s (Minimum 1,5 s)."""
     return (b"\x00\x00" * int(SAMPLE_RATE * before) + sep
             + b"\x00\x00" * int(SAMPLE_RATE * after))
 
 
-def insert_separators(pcm: bytes, count: int, sep: bytes, min_s: float) -> tuple[bytes, int]:
-    """Ersetzt die `count` längsten Pausen (≥ min_s) durch den Themen-Trenner.
-    Findet die TTS weniger lange Pausen, bleiben die übrigen Stellen einfach still."""
-    if not count or not sep:
-        return pcm, 0
-    runs = sorted(_silences(pcm, min_s), key=lambda r: r[1] - r[0], reverse=True)[:count]
-    for start, end in sorted(runs, reverse=True):  # von hinten, damit Positionen stimmen
+def _phrase(text: str, words: int = 7) -> str:
+    return " ".join(text.split()[:words])
+
+
+def find_topic_starts(pcm: bytes, phrases: list[str], cfg: dict, api_key: str | None) -> list[float | None]:
+    """Fragt ein Gemini-Modell (nicht die TTS) nach den Startzeiten der Themen-Sätze im Audio.
+    Ein Aufruf pro Folge. Bei Fehlern: leere Liste (dann bleibt es bei der Sprechpause)."""
+    models = cfg.get("audio", {}).get("align_models") or ["gemini-flash-latest"]
+    with tempfile.TemporaryDirectory() as tmp:
+        wav, mp3 = Path(tmp) / "s.wav", Path(tmp) / "s.mp3"
+        with wave.open(str(wav), "wb") as w:
+            w.setnchannels(1); w.setsampwidth(2); w.setframerate(SAMPLE_RATE); w.writeframes(pcm)
+        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(wav), "-b:a", "48k", str(mp3)], check=True)
+        data = base64.b64encode(mp3.read_bytes()).decode()
+    prompt = ("Gib für jeden der folgenden Satzanfänge die Startzeit in Sekunden (auf Zehntelsekunden genau, "
+              "ab Beginn der Datei) zurück, an der dieser Satz im Audio gesprochen beginnt. Antworte nur mit "
+              "JSON: eine Liste von Zahlen in derselben Reihenfolge, null wenn ein Satz fehlt.\n"
+              + "\n".join(f"{i + 1}. {p}" for i, p in enumerate(phrases)))
+    body = {"contents": [{"parts": [{"inline_data": {"mime_type": "audio/mpeg", "data": data}},
+                                    {"text": prompt}]}],
+            "generationConfig": {"responseMimeType": "application/json", "temperature": 0}}
+    headers = {"Content-Type": "application/json"}
+    if api_key:
+        headers["x-goog-api-key"] = api_key
+    last = ""
+    for model in models:
+        url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+        for attempt in range(1, 4):
+            try:
+                r = requests.post(url, headers=headers, json=body, timeout=300)
+                if r.status_code in (429, 500, 502, 503, 504):
+                    last = f"{model}: HTTP {r.status_code}"
+                    time.sleep(15 * attempt)
+                    continue
+                r.raise_for_status()
+                text = r.json()["candidates"][0]["content"]["parts"][-1]["text"]
+                times = json.loads(text)
+                if not isinstance(times, list) or len(times) != len(phrases):
+                    raise ValueError(f"unerwartete Antwort: {text[:200]}")
+                return [float(t) if isinstance(t, (int, float)) else None for t in times]
+            except Exception as e:  # Trenner sind ein Extra – Folge nie daran scheitern lassen
+                last = f"{model}: {str(e)[:200]}"
+                break
+    print(f"  Themen-Trenner: Zeitpunkte nicht ermittelt ({last})", flush=True)
+    return []
+
+
+def insert_separators(pcm: bytes, times: list[float | None], sep: bytes,
+                      tolerance: float = 1.0) -> tuple[bytes, int]:
+    """Ersetzt pro Zeitpunkt die nächstgelegene Sprechpause (Ende der Stille = Satzbeginn) durch
+    Stille + Ping + Stille. Ohne passende Pause in der Nähe bleibt die Stelle unverändert."""
+    runs = _silences(pcm)
+    chosen: list[tuple[int, int]] = []
+    for t in times:
+        if t is None:
+            continue
+        pos = t * SAMPLE_RATE
+        best = min(runs, key=lambda r: abs(r[1] - pos), default=None)
+        if best and abs(best[1] - pos) <= tolerance * SAMPLE_RATE and best not in chosen:
+            chosen.append(best)
+    for start, end in sorted(chosen, reverse=True):  # von hinten, damit Positionen stimmen
         pcm = pcm[:start * 2] + topic_break(sep) + pcm[end * 2:]
-    return pcm, len(runs)
-
-
-def _strip_leading_silence(pcm: bytes) -> bytes:
-    import array
-    a = array.array("h", pcm)
-    i = 0
-    while i < len(a) and abs(a[i]) < 400:
-        i += 1
-    return pcm[max(0, i - SAMPLE_RATE // 50) * 2:]
+    return pcm, len(chosen)
 
 
 def build(week: str, cfg: dict, api_key: str | None, dry_run: bool,
@@ -395,8 +438,7 @@ def build(week: str, cfg: dict, api_key: str | None, dry_run: bool,
     path = script or SCRIPTS / f"{week}.md"
     names = [s["name"] for s in cfg["tts"]["speakers"]]
     meta, turns = parse_script(path, names)
-    sep_cfg = cfg.get("audio", {}).get("separator")
-    chunks = chunk_turns(turns, int(cfg["tts"]["max_chars_per_request"]), split_topics=bool(sep_cfg))
+    chunks = chunk_turns(turns, int(cfg["tts"]["max_chars_per_request"]))
     chars = sum(len(t["text"]) for t in turns)
     print(f"{episode_title(week, meta['title'])} | {pub_date(week)}")
     pauses = sum(1 for t in turns if t.get("pause"))
@@ -408,29 +450,18 @@ def build(week: str, cfg: dict, api_key: str | None, dry_run: bool,
         return None
 
     silence = b"\x00\x00" * int(SAMPLE_RATE * 0.35)
-    min_gap = float(cfg.get("audio", {}).get("separator_min_gap", 0.8))
     pcm = b""
-    pings = wanted = 0
     for i, chunk in enumerate(chunks, 1):
         if i > 1:
             time.sleep(float(cfg["tts"].get("pause_seconds", 0)))
+            pcm += silence
         print(f"  Teil {i}/{len(chunks)} …", flush=True)
-        part = synthesize(chunk, cfg, api_key)
-        inner = sum(1 for t in chunk[1:] if t.get("pause"))
-        part, n = insert_separators(part, inner, sep, min_gap)
-        pings += n
-        wanted += inner
-        if i > 1:
-            if chunk[0].get("pause") and sep:  # Themenwechsel genau an der Teilgrenze
-                part = _strip_leading_silence(part)
-                pcm += topic_break(sep)
-                pings += 1
-                wanted += 1
-            else:
-                pcm += silence
-        pcm += part
-    if sep and wanted:
-        print(f"  Themen-Trenner: {pings} von {wanted} gesetzt", flush=True)
+        pcm += synthesize(chunk, cfg, api_key)
+    topic_turns = [t for t in turns if t.get("pause")]
+    if sep and topic_turns:
+        times = find_topic_starts(pcm, [_phrase(t["text"]) for t in topic_turns], cfg, api_key)
+        pcm, n = insert_separators(pcm, times, sep)
+        print(f"  Themen-Trenner: {n} von {len(topic_turns)} gesetzt", flush=True)
     if intro:
         pcm = intro + b"\x00\x00" * int(SAMPLE_RATE * 0.2) + pcm
 

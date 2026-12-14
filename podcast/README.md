@@ -67,9 +67,11 @@ Verzeichnisse: `owner_email` in `show.yaml` ist gesetzt (für die Bestätigung n
 - **Lokal:** mit `GEMINI_API_KEY` als Umgebungsvariable gleich aufrufen.
 - **Themen-Trenner:** Eine eigene Zeile `[Pause]` im Skript erzeugt vor der nächsten Wortmeldung einen
   kurzen Sonar-Ping mit Pause (zusammen ca. 1,9 s, Minimum 1,5 s; `audio.separator` in `show.yaml`,
-  Datei `podcast/assets/separator-ping.wav` aus `make_jingle.py`). Dafür wird jedes Thema einzeln
-  vertont (ca. 10 TTS-Aufrufe pro Sprache statt 2), weil Pausen-Anweisungen an die TTS im Test nicht
-  zuverlässig eingehalten wurden. `build_episode.py` meldet «Themen-Trenner: x von y gesetzt».
+  Datei `podcast/assets/separator-ping.wav` aus `make_jingle.py`). Weil die TTS Pausen-Anweisungen nicht
+  zuverlässig einhält, sucht nach der Vertonung ein Gemini-Modell (`audio.align_models`, 1 Aufruf pro
+  Folge, nicht das TTS-Kontingent) die Startzeiten der Themen-Sätze; der Ping ersetzt die Sprechpause
+  dort. Test KW 50: 9 von 9 gesetzt. Schlägt das fehl, entsteht die Folge trotzdem, nur ohne Ping.
+  `build_episode.py` meldet «Themen-Trenner: x von y gesetzt».
 - **Skript prüfen ohne API:** `python podcast/tools/build_episode.py --dry-run`
 - **Drei Sprachen** (ab KW 47): Schweizerdeutsch (`feed.xml`, unverändert), Deutsch (`feed-de.xml`)
   und Englisch (`feed-en.xml`). Einstellungen unter `languages` in `show.yaml`, Skripte in
