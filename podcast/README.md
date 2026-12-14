@@ -66,7 +66,7 @@ Verzeichnisse: `owner_email` in `show.yaml` ist gesetzt (für die Bestätigung n
   `python podcast/tools/build_episode.py --week 2026-W46 --force`
 - **Lokal:** mit `GEMINI_API_KEY` als Umgebungsvariable gleich aufrufen.
 - **Themen-Pausen:** Eine eigene Zeile `[Pause]` im Skript erzeugt vor der nächsten Wortmeldung eine
-  kurze Sprechpause (Anweisung `tts.topic_pause` in `show.yaml`, Standard `[medium pause]` ≈ 1,5 s).
+  kurze Sprechpause (Anweisung `tts.topic_pause` in `show.yaml`, Standard `[short pause]` ≈ 0,7 s).
 - **Skript prüfen ohne API:** `python podcast/tools/build_episode.py --dry-run`
 - **Drei Sprachen** (ab KW 47): Schweizerdeutsch (`feed.xml`, unverändert), Deutsch (`feed-de.xml`)
   und Englisch (`feed-en.xml`). Einstellungen unter `languages` in `show.yaml`, Skripte in

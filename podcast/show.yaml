@@ -41,9 +41,9 @@ tts:
   # Pause zwischen Aufrufen (Gratis-Kontingent hat tiefe Limits pro Minute)
   pause_seconds: 20
   # Pause zwischen zwei Themen: Eine eigene Zeile «[Pause]» im Skript setzt diese Anweisung vor die
-  # nächste Wortmeldung. «[medium pause]» ergab im Test (KW 50) rund 1,5 s Stille, «[long pause]»
-  # knapp 6 s (zu lang). Leer lassen, um Themen-Pausen auszuschalten.
-  topic_pause: "[medium pause]"
+  # nächste Wortmeldung. Gemessen (KW 50): «[short pause]» ≈ 0,7 s, «[medium pause]» ≈ 1,5 s,
+  # «[long pause]» knapp 6 s. Leer lassen, um Themen-Pausen auszuschalten.
+  topic_pause: "[short pause]"
   # Genau zwei Sprecher (Limit der API pro Aufruf). Namen müssen im Skript so vorkommen.
   speakers:
     - name: "Lena"
