@@ -214,8 +214,9 @@ Marc: <nächste Meldung> ...
 - Reihenfolge fix: Intro → Global → Europa → Schweiz → Auf dem Radar (optional) → Abschluss.
 - **Pause zwischen Themen:** Vor jedem neuen Thema (jede neue Meldung, jeder Wechsel der Region,
   vor «Auf dem Radar» und vor dem Abschluss) eine eigene Zeile `[Pause]` setzen – nicht nach dem
-  Intro-Hinweis vor der ersten Meldung, nicht innerhalb einer Meldung. `build_episode.py` macht daraus
-  eine kurze Sprechpause (`tts.topic_pause` in `show.yaml`); der Dry-Run zeigt die Zahl der Themen-Pausen.
+  Intro-Hinweis vor der ersten Meldung, nicht innerhalb einer Meldung. `build_episode.py` setzt dort
+  einen kurzen Ping mit Pause (`audio.separator` in `show.yaml`); der Dry-Run zeigt die Zahl der
+  Themen-Pausen. Jedes Thema ist ein eigener TTS-Aufruf – die Wartezeit zwischen den Aufrufen ist normal.
 - Sprecher `Lena` und `Marc`, jede Zeile beginnt mit `Lena:` oder `Marc:`. Optional Stil in eckigen Klammern: `Marc [überrascht]: ...`. Kurze, abwechselnde Wortmeldungen, kein Smalltalk.
 - **Inhalt nur aus dem Post.** Keine zusätzlichen Fakten, Zahlen oder Wertungen, keine Superlative.
 - **Fürs Ohr schreiben:** Zahlen und Versionen ausschreiben (Schweizerdeutsch-Fassung im Berner Dialekt) («Fable foif Punkt zwöi», «foifefüfzg Millione Franke»). Keine URLs, kein Markdown, keine Klammern, keine Code-Bezeichner.

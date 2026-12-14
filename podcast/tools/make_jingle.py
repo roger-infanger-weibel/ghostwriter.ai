@@ -6,7 +6,10 @@ Aufbau (ca. 4 s, 24 kHz mono 16 Bit, gleiches Format wie die TTS-Stimmen):
   - drei Sonar-Pings mit Hall/Echo, der letzte etwas höher
   - kurzes Ausblenden, damit die Begrüssung sauber anschliesst
 
-Aufruf: python podcast/tools/make_jingle.py
+Zusätzlich der Themen-Trenner (podcast/assets/separator-ping.wav, ca. 1,2 s): ein einzelner,
+leiserer Sonar-Ping mit zwei Echos. build_episode.py setzt ihn bei jeder Zeile «[Pause]» ein.
+
+Aufruf: python podcast/tools/make_jingle.py   (erzeugt beide Dateien)
 """
 from __future__ import annotations
 
@@ -18,6 +21,7 @@ import numpy as np
 SR = 24000
 DUR = 4.2
 OUT = Path(__file__).resolve().parents[1] / "assets" / "intro-radar.wav"
+SEP_OUT = OUT.with_name("separator-ping.wav")
 
 
 def env_exp(n: int, tau: float) -> np.ndarray:
@@ -36,6 +40,30 @@ def add(buf: np.ndarray, sig: np.ndarray, at: float, gain: float) -> None:
     i = int(at * SR)
     j = min(len(buf), i + len(sig))
     buf[i:j] += gain * sig[: j - i]
+
+
+def write_wav(path: Path, out: np.ndarray) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(1)
+        w.setsampwidth(2)
+        w.setframerate(SR)
+        w.writeframes((np.clip(out, -1, 1) * 32767).astype("<i2").tobytes())
+
+
+def make_separator() -> None:
+    """Themen-Trenner: ein Ping (wie in der Startmusik) mit zwei Echos, deutlich leiser als die Stimmen."""
+    n = int(1.2 * SR)
+    out = np.zeros(n)
+    p = ping(1320, 1.2)
+    add(out, p, 0.0, 1.0)
+    add(out, p, 0.23, 0.35)
+    add(out, p, 0.46, 0.12)
+    k = int(0.25 * SR)
+    out[-k:] *= np.linspace(1.0, 0.0, k) ** 2
+    out = out / max(1e-9, np.max(np.abs(out))) * 0.35
+    write_wav(SEP_OUT, out)
+    print(f"{SEP_OUT} ({n / SR:.1f} s)")
 
 
 def main() -> None:
@@ -73,6 +101,7 @@ def main() -> None:
         w.setframerate(SR)
         w.writeframes(pcm.tobytes())
     print(f"{OUT} ({DUR:.1f} s)")
+    make_separator()
 
 
 if __name__ == "__main__":

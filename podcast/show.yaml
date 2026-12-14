@@ -57,6 +57,14 @@ audio:
   bitrate: "64k"
   # Startmusik vor jeder Folge (rein synthetisch, neu erzeugen: python podcast/tools/make_jingle.py)
   intro: "assets/intro-radar.wav"
+  # Themen-Trenner: Bei jeder Zeile «[Pause]» beginnt ein neuer TTS-Aufruf, und dazwischen kommt
+  # Stille + dieser Ping + Stille (zusammen ca. 1,9 s, Minimum 1,5 s). Kostet einen Aufruf pro
+  # Thema (ca. 10 pro Sprache statt 2). Pausen-Anweisungen an die TTS wurden im Test (KW 50) nicht
+  # zuverlässig eingehalten, darum diese Lösung. Erzeugt mit python podcast/tools/make_jingle.py.
+  # Leer lassen = keine Trennung pro Thema, nur tts.topic_pause (unzuverlässig).
+  separator: "assets/separator-ping.wav"
+  # Nur für lange Pausen innerhalb eines Aufrufs (Fallback): ab dieser Länge (s) gilt Stille als Themen-Pause.
+  separator_min_gap: 2.0
 
 # Ziellänge: fast 3 Minuten. ca. 15 Zeichen Sprache pro Sekunde (gemessen KW 35–47).
 # build_episode.py warnt beim --dry-run, wenn das Skript ausserhalb liegt.

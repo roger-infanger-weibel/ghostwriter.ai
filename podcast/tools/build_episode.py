@@ -129,13 +129,15 @@ def parse_script(path: Path, speaker_names: list[str]) -> tuple[dict, list[dict]
     return meta, turns
 
 
-def chunk_turns(turns: list[dict], max_chars: int) -> list[list[dict]]:
+def chunk_turns(turns: list[dict], max_chars: int, split_topics: bool = False) -> list[list[dict]]:
+    """Teilt das Skript in API-Aufrufe. Mit split_topics beginnt bei jeder «[Pause]» ein neuer
+    Aufruf, damit der Themen-Trenner exakt an der Grenze sitzt."""
     chunks: list[list[dict]] = []
     cur: list[dict] = []
     size = 0
     for t in turns:
         n = len(t["text"])
-        if cur and size + n > max_chars:
+        if cur and (size + n > max_chars or (split_topics and t.get("pause"))):
             chunks.append(cur)
             cur, size = [], 0
         cur.append(t)
@@ -195,7 +197,7 @@ def synthesize(chunk: list[dict], cfg: dict, api_key: str | None) -> bytes:
         if style:
             ann["style"] = style
         text = t["text"]
-        if t.get("pause") and tts.get("topic_pause"):
+        if t.get("pause") and tts.get("topic_pause") and t is not chunk[0]:
             text = f'{tts["topic_pause"]} {text}'
         content.append({"type": "text", "text": text, "annotations": [ann]})
     body = {
@@ -334,29 +336,101 @@ def load_intro(cfg: dict) -> bytes:
     return _to_pcm(path.read_bytes())
 
 
+def load_separator(cfg: dict) -> bytes:
+    """Themen-Trenner (Ping) als PCM oder leer, wenn keiner konfiguriert ist."""
+    rel = cfg.get("audio", {}).get("separator")
+    if not rel:
+        return b""
+    path = PODCAST / rel
+    if not path.exists():
+        raise FileNotFoundError(f"Themen-Trenner fehlt: {path} (python podcast/tools/make_jingle.py)")
+    return _to_pcm(path.read_bytes())
+
+
+def _silences(pcm: bytes, min_s: float) -> list[tuple[int, int]]:
+    """Stille Abschnitte (Start, Ende in Samples) ab min_s Sekunden, ohne Anfang und Ende des Audios."""
+    import array
+    a = array.array("h", pcm)
+    win = SAMPLE_RATE // 50  # 20 ms
+    runs, start = [], None
+    for i in range(0, len(a) - win + 1, win):
+        quiet = max(a[i:i + win]) < 400 and -min(a[i:i + win]) < 400
+        if quiet and start is None:
+            start = i
+        elif not quiet and start is not None:
+            if start > 0 and i - start >= min_s * SAMPLE_RATE:
+                runs.append((start, i))
+            start = None
+    return runs  # Stille am Ende (start offen) wird bewusst ignoriert
+
+
+def topic_break(sep: bytes, before: float = 0.35, after: float = 0.3) -> bytes:
+    """Stille + Ping + Stille, zusammen mind. 1,5 s."""
+    return (b"\x00\x00" * int(SAMPLE_RATE * before) + sep
+            + b"\x00\x00" * int(SAMPLE_RATE * after))
+
+
+def insert_separators(pcm: bytes, count: int, sep: bytes, min_s: float) -> tuple[bytes, int]:
+    """Ersetzt die `count` längsten Pausen (≥ min_s) durch den Themen-Trenner.
+    Findet die TTS weniger lange Pausen, bleiben die übrigen Stellen einfach still."""
+    if not count or not sep:
+        return pcm, 0
+    runs = sorted(_silences(pcm, min_s), key=lambda r: r[1] - r[0], reverse=True)[:count]
+    for start, end in sorted(runs, reverse=True):  # von hinten, damit Positionen stimmen
+        pcm = pcm[:start * 2] + topic_break(sep) + pcm[end * 2:]
+    return pcm, len(runs)
+
+
+def _strip_leading_silence(pcm: bytes) -> bytes:
+    import array
+    a = array.array("h", pcm)
+    i = 0
+    while i < len(a) and abs(a[i]) < 400:
+        i += 1
+    return pcm[max(0, i - SAMPLE_RATE // 50) * 2:]
+
+
 def build(week: str, cfg: dict, api_key: str | None, dry_run: bool,
           script: Path | None = None, out: Path | None = None) -> dict | None:
     path = script or SCRIPTS / f"{week}.md"
     names = [s["name"] for s in cfg["tts"]["speakers"]]
     meta, turns = parse_script(path, names)
-    chunks = chunk_turns(turns, int(cfg["tts"]["max_chars_per_request"]))
+    sep_cfg = cfg.get("audio", {}).get("separator")
+    chunks = chunk_turns(turns, int(cfg["tts"]["max_chars_per_request"]), split_topics=bool(sep_cfg))
     chars = sum(len(t["text"]) for t in turns)
     print(f"{episode_title(week, meta['title'])} | {pub_date(week)}")
     pauses = sum(1 for t in turns if t.get("pause"))
     print(f"{week}: {len(turns)} Wortmeldungen, {pauses} Themen-Pausen, {chars} Zeichen, {len(chunks)} API-Aufrufe")
     check_length(chars, cfg)
     intro = load_intro(cfg)
+    sep = load_separator(cfg)
     if dry_run:
         return None
 
     silence = b"\x00\x00" * int(SAMPLE_RATE * 0.35)
+    min_gap = float(cfg.get("audio", {}).get("separator_min_gap", 0.8))
     pcm = b""
+    pings = wanted = 0
     for i, chunk in enumerate(chunks, 1):
         if i > 1:
             time.sleep(float(cfg["tts"].get("pause_seconds", 0)))
-            pcm += silence
         print(f"  Teil {i}/{len(chunks)} …", flush=True)
-        pcm += synthesize(chunk, cfg, api_key)
+        part = synthesize(chunk, cfg, api_key)
+        inner = sum(1 for t in chunk[1:] if t.get("pause"))
+        part, n = insert_separators(part, inner, sep, min_gap)
+        pings += n
+        wanted += inner
+        if i > 1:
+            if chunk[0].get("pause") and sep:  # Themenwechsel genau an der Teilgrenze
+                part = _strip_leading_silence(part)
+                pcm += topic_break(sep)
+                pings += 1
+                wanted += 1
+            else:
+                pcm += silence
+        pcm += part
+    if sep and wanted:
+        print(f"  Themen-Trenner: {pings} von {wanted} gesetzt", flush=True)
     if intro:
         pcm = intro + b"\x00\x00" * int(SAMPLE_RATE * 0.2) + pcm
 

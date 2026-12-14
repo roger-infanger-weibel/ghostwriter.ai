@@ -65,8 +65,11 @@ Verzeichnisse: `owner_email` in `show.yaml` ist gesetzt (für die Bestätigung n
 - **Episode neu erzeugen** (z. B. nach Skriptkorrektur): in einer Cloud-Session
   `python podcast/tools/build_episode.py --week 2026-W46 --force`
 - **Lokal:** mit `GEMINI_API_KEY` als Umgebungsvariable gleich aufrufen.
-- **Themen-Pausen:** Eine eigene Zeile `[Pause]` im Skript erzeugt vor der nächsten Wortmeldung eine
-  kurze Sprechpause (Anweisung `tts.topic_pause` in `show.yaml`, Standard `[medium pause]` ≈ 1,5 s (Minimum laut Roger)).
+- **Themen-Trenner:** Eine eigene Zeile `[Pause]` im Skript erzeugt vor der nächsten Wortmeldung einen
+  kurzen Sonar-Ping mit Pause (zusammen ca. 1,9 s, Minimum 1,5 s; `audio.separator` in `show.yaml`,
+  Datei `podcast/assets/separator-ping.wav` aus `make_jingle.py`). Dafür wird jedes Thema einzeln
+  vertont (ca. 10 TTS-Aufrufe pro Sprache statt 2), weil Pausen-Anweisungen an die TTS im Test nicht
+  zuverlässig eingehalten wurden. `build_episode.py` meldet «Themen-Trenner: x von y gesetzt».
 - **Skript prüfen ohne API:** `python podcast/tools/build_episode.py --dry-run`
 - **Drei Sprachen** (ab KW 47): Schweizerdeutsch (`feed.xml`, unverändert), Deutsch (`feed-de.xml`)
   und Englisch (`feed-en.xml`). Einstellungen unter `languages` in `show.yaml`, Skripte in
