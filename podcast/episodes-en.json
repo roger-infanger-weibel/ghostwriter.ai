@@ -144,5 +144,62 @@
     "bytes": 1379540,
     "duration_seconds": 172,
     "pub_date": "Sun, 06 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "id": "2026-W50",
+    "title": "Week 50 · 7–13 December 2026: Claude bans cryptanalysis, Anthropic warns, court rules on AI model weights",
+    "description": "Period: 7–13 December 2026. Anthropic bans using Claude to break encryption and rates the risk from automated AI research as uncertain. Google opens its Gemini agent to rival models, and a British court rules on AI model weights. Plus: the EU backs AI for cyber defence, and an AI-assisted attack hits Swiss software maker Abacus.",
+    "post": "posts/2026-W50.md",
+    "news": [
+      {
+        "region": "global",
+        "title": "Anthropic: Claude may no longer be used to break encryption",
+        "url": "https://the-decoder.de/anthropic-zieht-krypto-bremse-bei-claude-waehrend-eigener-forscher-naechste-mathe-durchbrueche-ankuendigt/"
+      },
+      {
+        "region": "global",
+        "title": "Anthropic: risk from automated AI research now rated \"uncertain\"",
+        "url": "https://www.anthropic.com/news/risk-report-updates"
+      },
+      {
+        "region": "global",
+        "title": "Google: Gemini agent for businesses worldwide, also with Anthropic and OpenAI models",
+        "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+      },
+      {
+        "region": "global",
+        "title": "United Kingdom: court rules AI model weights are not an infringing copy",
+        "url": "https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/"
+      },
+      {
+        "region": "global",
+        "title": "China: freely available Kimi model reaches the hacking skills of top models",
+        "url": "https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find"
+      },
+      {
+        "region": "europa",
+        "title": "European Commission: challenge for AI-powered cyber defence, organised with Mistral",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity"
+      },
+      {
+        "region": "europa",
+        "title": "European Commission: AWS and Microsoft Azure designated as gatekeepers",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act"
+      },
+      {
+        "region": "schweiz",
+        "title": "Abacus Research: software maker fights AI-assisted cyberattack",
+        "url": "https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff"
+      },
+      {
+        "region": "schweiz",
+        "title": "Weight Space Labs: St. Gallen start-up trains an AI model on other AI models",
+        "url": "https://the-decoder.de/schweizer-start-up-macht-modellgewichte-zur-modalitaet-und-trainiert-erstes-foundation-model-fuer-neuronale-netze/"
+      }
+    ],
+    "file": "episodes/2026-W50-en.mp3",
+    "bytes": 1338044,
+    "duration_seconds": 167,
+    "pub_date": "Sun, 13 Dec 2026 17:00:00 +0000"
   }
 ]

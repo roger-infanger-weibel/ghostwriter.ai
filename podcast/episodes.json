@@ -264,5 +264,62 @@
     "bytes": 1473078,
     "duration_seconds": 184,
     "pub_date": "Sun, 06 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "id": "2026-W50",
+    "title": "KW 50 · 7.–13. Dezember 2026: Claude-Verbot für Kryptoanalyse, Anthropic warnt, Grichtsentscheid zu KI-Modäll",
+    "description": "Zitruum: 7.–13. Dezember 2026. D Highlights vo de Wuche i drei Minute: Anthropic verbietet, Claude zum Knacke vo Verschlüsselig z bruuche, u stuft ds Risiko vo automatisierter KI-Forschig als unsicher i. Google öffnet si Gemini-Agent für Modäll vo dr Konkurränz, u es britisches Gricht entscheidet über KI-Modällgwicht. Dezue: d EU setzt uf KI für Cyberabwehr, u e KI-gstützte Agriff trifft Abacus.",
+    "post": "posts/2026-W50.md",
+    "news": [
+      {
+        "region": "global",
+        "title": "Anthropic: Claude darf nümm zum Knacke vo Verschlüsselig bruucht wärde",
+        "url": "https://the-decoder.de/anthropic-zieht-krypto-bremse-bei-claude-waehrend-eigener-forscher-naechste-mathe-durchbrueche-ankuendigt/"
+      },
+      {
+        "region": "global",
+        "title": "Anthropic: Risiko dür automatisierti KI-Forschig nöi als «unsicher» igstuft",
+        "url": "https://www.anthropic.com/news/risk-report-updates"
+      },
+      {
+        "region": "global",
+        "title": "Google: Gemini-Agent für Firme wäutwit, ou mit Modäll vo Anthropic u OpenAI",
+        "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+      },
+      {
+        "region": "global",
+        "title": "Grossbritannie: Gricht urteilt, KI-Modällgwicht si kei rächtswidrigi Kopie",
+        "url": "https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/"
+      },
+      {
+        "region": "global",
+        "title": "China: Frei verfüegbars Kimi-Modäll erreicht Hacker-Fähigkeite vo de Spitzemodäll",
+        "url": "https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find"
+      },
+      {
+        "region": "europa",
+        "title": "EU-Kommission: Wettbewärb für KI-gstützti Cyberabwehr, organisiert mit Mistral",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity"
+      },
+      {
+        "region": "europa",
+        "title": "EU-Kommission: AWS u Microsoft Azure als Gatekeeper igstuft",
+        "url": "https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act"
+      },
+      {
+        "region": "schweiz",
+        "title": "Abacus Research: Softwareherstöuer wehrt KI-gstützte Cyberagriff ab",
+        "url": "https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff"
+      },
+      {
+        "region": "schweiz",
+        "title": "Weight Space Labs: St. Galler Start-up trainiert KI-Modäll uf angere KI-Modäll",
+        "url": "https://the-decoder.de/schweizer-start-up-macht-modellgewichte-zur-modalitaet-und-trainiert-erstes-foundation-model-fuer-neuronale-netze/"
+      }
+    ],
+    "file": "episodes/2026-W50.mp3",
+    "bytes": 1483796,
+    "duration_seconds": 185,
+    "pub_date": "Sun, 13 Dec 2026 17:00:00 +0000"
   }
 ]

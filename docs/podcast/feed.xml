@@ -9,7 +9,7 @@
     <atom:link href="https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>De Podcast entstaht HOOTL (Human Out of the Loop): automatisierti KI-News-Aggregation – i öppe 3 Minute pro Wuche. De Inhalt wird vo KI-Agänte erstellt und vo KI-Persone verzellt. Gliederet: Global / Europa / Schwiiz / Neus im Radar.</description>
     <language>de-ch</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:12:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:11:43 +0000</lastBuildDate>
     <itunes:subtitle>Di wichtigschte KI-News vo de Wuche – Global, Europa, Schwiiz</itunes:subtitle>
     <itunes:summary>De Podcast entstaht HOOTL (Human Out of the Loop): automatisierti KI-News-Aggregation – i öppe 3 Minute pro Wuche. De Inhalt wird vo KI-Agänte erstellt und vo KI-Persone verzellt. Gliederet: Global / Europa / Schwiiz / Neus im Radar.</itunes:summary>
     <itunes:author>Roger Infanger Weibel</itunes:author>
@@ -26,6 +26,47 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>KW 50 · 7.–13. Dezember 2026: Claude-Verbot für Kryptoanalyse, Anthropic warnt, Grichtsentscheid zu KI-Modäll</title>
+      <description>Zitruum: 7.–13. Dezember 2026. D Highlights vo de Wuche i drei Minute: Anthropic verbietet, Claude zum Knacke vo Verschlüsselig z bruuche, u stuft ds Risiko vo automatisierter KI-Forschig als unsicher i. Google öffnet si Gemini-Agent für Modäll vo dr Konkurränz, u es britisches Gricht entscheidet über KI-Modällgwicht. Dezue: d EU setzt uf KI für Cyberabwehr, u e KI-gstützte Agriff trifft Abacus.
+
+🌍 Global
+• Anthropic: Claude darf nümm zum Knacke vo Verschlüsselig bruucht wärde
+  https://the-decoder.de/anthropic-zieht-krypto-bremse-bei-claude-waehrend-eigener-forscher-naechste-mathe-durchbrueche-ankuendigt/
+• Anthropic: Risiko dür automatisierti KI-Forschig nöi als «unsicher» igstuft
+  https://www.anthropic.com/news/risk-report-updates
+• Google: Gemini-Agent für Firme wäutwit, ou mit Modäll vo Anthropic u OpenAI
+  https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/
+• Grossbritannie: Gricht urteilt, KI-Modällgwicht si kei rächtswidrigi Kopie
+  https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/
+• China: Frei verfüegbars Kimi-Modäll erreicht Hacker-Fähigkeite vo de Spitzemodäll
+  https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find
+
+🇪🇺 Europa
+• EU-Kommission: Wettbewärb für KI-gstützti Cyberabwehr, organisiert mit Mistral
+  https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity
+• EU-Kommission: AWS u Microsoft Azure als Gatekeeper igstuft
+  https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act
+
+🇨🇭 Schwiiz
+• Abacus Research: Softwareherstöuer wehrt KI-gstützte Cyberagriff ab
+  https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff
+• Weight Space Labs: St. Galler Start-up trainiert KI-Modäll uf angere KI-Modäll
+  https://the-decoder.de/schweizer-start-up-macht-modellgewichte-zur-modalitaet-und-trainiert-erstes-foundation-model-fuer-neuronale-netze/
+
+🤖 Recherchiert und gschribe vo KI-Agänte, gsproche vo KI-Stimme (HOOTL – Human Out of the Loop).
+
+📄 Ganzi Shownotes: https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W50.md
+🔎 Alli dursuechte Quelle: https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/SOURCES.md</description>
+      <content:encoded><![CDATA[<p>Zitruum: 7.–13. Dezember 2026. D Highlights vo de Wuche i drei Minute: Anthropic verbietet, Claude zum Knacke vo Verschlüsselig z bruuche, u stuft ds Risiko vo automatisierter KI-Forschig als unsicher i. Google öffnet si Gemini-Agent für Modäll vo dr Konkurränz, u es britisches Gricht entscheidet über KI-Modällgwicht. Dezue: d EU setzt uf KI für Cyberabwehr, u e KI-gstützte Agriff trifft Abacus.</p><p><b>🌍 Global</b></p><ul><li><a href="https://the-decoder.de/anthropic-zieht-krypto-bremse-bei-claude-waehrend-eigener-forscher-naechste-mathe-durchbrueche-ankuendigt/">Anthropic: Claude darf nümm zum Knacke vo Verschlüsselig bruucht wärde</a></li><li><a href="https://www.anthropic.com/news/risk-report-updates">Anthropic: Risiko dür automatisierti KI-Forschig nöi als «unsicher» igstuft</a></li><li><a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">Google: Gemini-Agent für Firme wäutwit, ou mit Modäll vo Anthropic u OpenAI</a></li><li><a href="https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/">Grossbritannie: Gricht urteilt, KI-Modällgwicht si kei rächtswidrigi Kopie</a></li><li><a href="https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find">China: Frei verfüegbars Kimi-Modäll erreicht Hacker-Fähigkeite vo de Spitzemodäll</a></li></ul><p><b>🇪🇺 Europa</b></p><ul><li><a href="https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity">EU-Kommission: Wettbewärb für KI-gstützti Cyberabwehr, organisiert mit Mistral</a></li><li><a href="https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act">EU-Kommission: AWS u Microsoft Azure als Gatekeeper igstuft</a></li></ul><p><b>🇨🇭 Schwiiz</b></p><ul><li><a href="https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff">Abacus Research: Softwareherstöuer wehrt KI-gstützte Cyberagriff ab</a></li><li><a href="https://the-decoder.de/schweizer-start-up-macht-modellgewichte-zur-modalitaet-und-trainiert-erstes-foundation-model-fuer-neuronale-netze/">Weight Space Labs: St. Galler Start-up trainiert KI-Modäll uf angere KI-Modäll</a></li></ul><p>🤖 Recherchiert und gschribe vo KI-Agänte, gsproche vo KI-Stimme (HOOTL – Human Out of the Loop).</p><p>📄 <a href="https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W50.md">Ganzi Shownotes</a><br>🔎 <a href="https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/SOURCES.md">Alli dursuechte Quelle</a></p>]]></content:encoded>
+      <link>https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W50.md</link>
+      <guid isPermaLink="false">ghostwriter-ai-2026-W50</guid>
+      <pubDate>Sun, 13 Dec 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/episodes/2026-W50.mp3?v=1483796" length="1483796" type="audio/mpeg"/>
+      <itunes:duration>00:03:05</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>KW 49 · 30. November – 6. Dezember 2026: KI findet Schwäche i dr Verschlüsselig, Anthropic bremst, EU verbietet Nacktbild-Apps</title>
       <description>Zitruum: 30. November – 6. Dezember 2026. D Highlights vo de Wuche i drei Minute: OpenAI u Anthropic hei Schwäche i dr Internet-Verschlüsselig gfunde, Anthropic verschiebt ds Training vo dr nächschte Modäll-Generation, u GPT-sächs Astra knackt es britisches Cyber-Testnetz. Dezue: d EU verbietet KI-Nacktbild-Apps, u dr Bundesrat setzt uf KI i dr Bildig u quantesicheri Verschlüsselig.

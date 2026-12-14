@@ -9,7 +9,7 @@
     <atom:link href="https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>This podcast is made HOOTL (Human Out of the Loop): automated AI news aggregation – in about 3 minutes per week. The content is created by AI agents and narrated by AI voices. Structured: Global / Europe / Switzerland / New on the radar.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 07 Dec 2026 04:14:39 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 04:13:40 +0000</lastBuildDate>
     <itunes:subtitle>The week's most important AI news – global, Europe, Switzerland</itunes:subtitle>
     <itunes:summary>This podcast is made HOOTL (Human Out of the Loop): automated AI news aggregation – in about 3 minutes per week. The content is created by AI agents and narrated by AI voices. Structured: Global / Europe / Switzerland / New on the radar.</itunes:summary>
     <itunes:author>Roger Infanger Weibel</itunes:author>
@@ -26,6 +26,47 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Week 50 · 7–13 December 2026: Claude bans cryptanalysis, Anthropic warns, court rules on AI model weights</title>
+      <description>Period: 7–13 December 2026. Anthropic bans using Claude to break encryption and rates the risk from automated AI research as uncertain. Google opens its Gemini agent to rival models, and a British court rules on AI model weights. Plus: the EU backs AI for cyber defence, and an AI-assisted attack hits Swiss software maker Abacus.
+
+🌍 Global
+• Anthropic: Claude may no longer be used to break encryption
+  https://the-decoder.de/anthropic-zieht-krypto-bremse-bei-claude-waehrend-eigener-forscher-naechste-mathe-durchbrueche-ankuendigt/
+• Anthropic: risk from automated AI research now rated "uncertain"
+  https://www.anthropic.com/news/risk-report-updates
+• Google: Gemini agent for businesses worldwide, also with Anthropic and OpenAI models
+  https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/
+• United Kingdom: court rules AI model weights are not an infringing copy
+  https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/
+• China: freely available Kimi model reaches the hacking skills of top models
+  https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find
+
+🇪🇺 Europe
+• European Commission: challenge for AI-powered cyber defence, organised with Mistral
+  https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity
+• European Commission: AWS and Microsoft Azure designated as gatekeepers
+  https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act
+
+🇨🇭 Switzerland
+• Abacus Research: software maker fights AI-assisted cyberattack
+  https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff
+• Weight Space Labs: St. Gallen start-up trains an AI model on other AI models
+  https://the-decoder.de/schweizer-start-up-macht-modellgewichte-zur-modalitaet-und-trainiert-erstes-foundation-model-fuer-neuronale-netze/
+
+🤖 Researched and written by AI agents, voiced by AI (HOOTL – Human Out of the Loop).
+
+📄 Full show notes: https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W50.md
+🔎 All sources searched: https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/SOURCES.md</description>
+      <content:encoded><![CDATA[<p>Period: 7–13 December 2026. Anthropic bans using Claude to break encryption and rates the risk from automated AI research as uncertain. Google opens its Gemini agent to rival models, and a British court rules on AI model weights. Plus: the EU backs AI for cyber defence, and an AI-assisted attack hits Swiss software maker Abacus.</p><p><b>🌍 Global</b></p><ul><li><a href="https://the-decoder.de/anthropic-zieht-krypto-bremse-bei-claude-waehrend-eigener-forscher-naechste-mathe-durchbrueche-ankuendigt/">Anthropic: Claude may no longer be used to break encryption</a></li><li><a href="https://www.anthropic.com/news/risk-report-updates">Anthropic: risk from automated AI research now rated "uncertain"</a></li><li><a href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/">Google: Gemini agent for businesses worldwide, also with Anthropic and OpenAI models</a></li><li><a href="https://the-decoder.de/uk-gericht-urteilt-ki-modellgewichte-sind-keine-rechtswidrige-kopie/">United Kingdom: court rules AI model weights are not an infringing copy</a></li><li><a href="https://www.scmp.com/tech/tech-war/article/3377435/chinese-open-weight-ai-model-reaches-mythos-level-cyber-capabilities-researchers-find">China: freely available Kimi model reaches the hacking skills of top models</a></li></ul><p><b>🇪🇺 Europe</b></p><ul><li><a href="https://digital-strategy.ec.europa.eu/en/news/commission-launches-challenge-ai-powered-cybersecurity">European Commission: challenge for AI-powered cyber defence, organised with Mistral</a></li><li><a href="https://digital-strategy.ec.europa.eu/en/news/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act">European Commission: AWS and Microsoft Azure designated as gatekeepers</a></li></ul><p><b>🇨🇭 Switzerland</b></p><ul><li><a href="https://www.netzwoche.ch/news/2026-12-09/abacus-research-kaempft-gegen-ki-gestuetzten-cyberangriff">Abacus Research: software maker fights AI-assisted cyberattack</a></li><li><a href="https://the-decoder.de/schweizer-start-up-macht-modellgewichte-zur-modalitaet-und-trainiert-erstes-foundation-model-fuer-neuronale-netze/">Weight Space Labs: St. Gallen start-up trains an AI model on other AI models</a></li></ul><p>🤖 Researched and written by AI agents, voiced by AI (HOOTL – Human Out of the Loop).</p><p>📄 <a href="https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W50.md">Full show notes</a><br>🔎 <a href="https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/SOURCES.md">All sources searched</a></p>]]></content:encoded>
+      <link>https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W50.md</link>
+      <guid isPermaLink="false">ghostwriter-ai-2026-W50</guid>
+      <pubDate>Sun, 13 Dec 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/episodes/2026-W50-en.mp3?v=1338044" length="1338044" type="audio/mpeg"/>
+      <itunes:duration>00:02:47</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Week 49 · 30 November – 6 December 2026: AI finds weaknesses in encryption, Anthropic slows down, EU bans nudify apps</title>
       <description>Period: 30 November – 6 December 2026. OpenAI and Anthropic found weaknesses in internet encryption, Anthropic delays training its next model generation, and GPT-6 Astra breaks into a British cyber test network. Plus: the EU bans AI nudify apps, and Switzerland's Federal Council focuses on AI in education and quantum-safe encryption.
