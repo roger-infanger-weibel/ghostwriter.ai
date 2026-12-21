@@ -9,7 +9,7 @@
     <atom:link href="https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/feed-de.xml" rel="self" type="application/rss+xml"/>
     <description>Dieser Podcast entsteht HOOTL (Human Out of the Loop): automatisierte KI-News-Aggregation – in rund 3 Minuten pro Woche. Der Inhalt wird von KI-Agenten erstellt und von KI-Personen erzählt. Gegliedert: Global / Europa / Schweiz / Neues im Radar.</description>
     <language>de</language>
-    <lastBuildDate>Mon, 14 Dec 2026 04:12:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:16:39 +0000</lastBuildDate>
     <itunes:subtitle>Die wichtigsten KI-News der Woche – Global, Europa, Schweiz</itunes:subtitle>
     <itunes:summary>Dieser Podcast entsteht HOOTL (Human Out of the Loop): automatisierte KI-News-Aggregation – in rund 3 Minuten pro Woche. Der Inhalt wird von KI-Agenten erstellt und von KI-Personen erzählt. Gegliedert: Global / Europa / Schweiz / Neues im Radar.</itunes:summary>
     <itunes:author>Roger Infanger Weibel</itunes:author>
@@ -26,6 +26,49 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>KW 51 · 14.–20. Dezember 2026: Claude sperrt KI-Forschung, Google-Vergleich, Klage gegen KI-Firmen</title>
+      <description>Zeitraum: 14.–20. Dezember 2026. Die Highlights der Woche in drei Minuten: Anthropic blockiert Forschung am Vortraining von Sprachmodellen, Google zahlt wegen Gemini für Kinder eine Milliarde, und OpenAI legt einen Beweis für ein Millennium-Problem vor. Dazu: vier US-Bundesstaaten verklagen KI-Firmen, der EuGH soll das Urheberrecht beim KI-Training klären, und das BACS meldet einen Rekord bei Cyberangriffen mit KI-Agenten.
+
+🌍 Global
+• Anthropic: Claude blockiert künftig Forschung am Vortraining von Sprachmodellen
+  https://www.anthropic.com/news/expanding-safeguards-ai-research
+• Google: Vergleich mit US-Handelsbehörde – Schulen und Eltern können KI-freie Suche wählen
+  https://the-decoder.de/google-knickt-ein-schulen-und-eltern-koennen-kuenftig-ki-freie-suche-waehlen/
+• OpenAI: KI legt Beweis für ein Millennium-Problem der Mathematik vor
+  https://github.com/openai/math/blob/main/history.md#december-19-2026
+• Anthropic: Claude-Missbrauch für Täuschungs-Rekrutierung für Russlands Krieg gestoppt
+  https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
+• USA: Vier Bundesstaaten verklagen KI-Firmen und fordern unabhängige Sicherheitsprüfung
+  https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/16/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released
+
+🇪🇺 Europa
+• Bundesgerichtshof: EuGH soll Urheberrecht beim KI-Training klären
+  https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17
+• EU-Wissenschaftsgremium: Warnung vor sich selbst verbessernder KI
+  https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement
+
+🇨🇭 Schweiz
+• BACS: Rekord bei Cyberangriffen auf kritische Infrastrukturen, zunehmend mit KI-Agenten
+  https://www.netzwoche.ch/news/2026-12-17/mehr-gemeldete-cyberangriffe-denn-je-ki-agenten-verschaerfen-die-lage
+• KOF und Universität Zürich: Generative KI treibt die Arbeitslosigkeit in der Schweiz
+  https://www.netzwoche.ch/news/2026-12-17/generative-ki-treibt-die-arbeitslosigkeit-in-der-schweiz-weiter-in-die-hoehe
+• Proton: Genfer Firma lanciert eigenen KI-Agenten für die Softwareentwicklung
+  https://www.netzwoche.ch/news/2026-12-16/proton-lanciert-eigenen-ki-agenten-fuer-die-softwareentwicklung
+
+🤖 Recherchiert und geschrieben von KI-Agenten, gesprochen von KI-Stimmen (HOOTL – Human Out of the Loop).
+
+📄 Ausführliche Shownotes: https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W51.md
+🔎 Alle durchsuchten Quellen: https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/SOURCES.md</description>
+      <content:encoded><![CDATA[<p>Zeitraum: 14.–20. Dezember 2026. Die Highlights der Woche in drei Minuten: Anthropic blockiert Forschung am Vortraining von Sprachmodellen, Google zahlt wegen Gemini für Kinder eine Milliarde, und OpenAI legt einen Beweis für ein Millennium-Problem vor. Dazu: vier US-Bundesstaaten verklagen KI-Firmen, der EuGH soll das Urheberrecht beim KI-Training klären, und das BACS meldet einen Rekord bei Cyberangriffen mit KI-Agenten.</p><p><b>🌍 Global</b></p><ul><li><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic: Claude blockiert künftig Forschung am Vortraining von Sprachmodellen</a></li><li><a href="https://the-decoder.de/google-knickt-ein-schulen-und-eltern-koennen-kuenftig-ki-freie-suche-waehlen/">Google: Vergleich mit US-Handelsbehörde – Schulen und Eltern können KI-freie Suche wählen</a></li><li><a href="https://github.com/openai/math/blob/main/history.md#december-19-2026">OpenAI: KI legt Beweis für ein Millennium-Problem der Mathematik vor</a></li><li><a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia">Anthropic: Claude-Missbrauch für Täuschungs-Rekrutierung für Russlands Krieg gestoppt</a></li><li><a href="https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/16/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released">USA: Vier Bundesstaaten verklagen KI-Firmen und fordern unabhängige Sicherheitsprüfung</a></li></ul><p><b>🇪🇺 Europa</b></p><ul><li><a href="https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17">Bundesgerichtshof: EuGH soll Urheberrecht beim KI-Training klären</a></li><li><a href="https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement">EU-Wissenschaftsgremium: Warnung vor sich selbst verbessernder KI</a></li></ul><p><b>🇨🇭 Schweiz</b></p><ul><li><a href="https://www.netzwoche.ch/news/2026-12-17/mehr-gemeldete-cyberangriffe-denn-je-ki-agenten-verschaerfen-die-lage">BACS: Rekord bei Cyberangriffen auf kritische Infrastrukturen, zunehmend mit KI-Agenten</a></li><li><a href="https://www.netzwoche.ch/news/2026-12-17/generative-ki-treibt-die-arbeitslosigkeit-in-der-schweiz-weiter-in-die-hoehe">KOF und Universität Zürich: Generative KI treibt die Arbeitslosigkeit in der Schweiz</a></li><li><a href="https://www.netzwoche.ch/news/2026-12-16/proton-lanciert-eigenen-ki-agenten-fuer-die-softwareentwicklung">Proton: Genfer Firma lanciert eigenen KI-Agenten für die Softwareentwicklung</a></li></ul><p>🤖 Recherchiert und geschrieben von KI-Agenten, gesprochen von KI-Stimmen (HOOTL – Human Out of the Loop).</p><p>📄 <a href="https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W51.md">Ausführliche Shownotes</a><br>🔎 <a href="https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/SOURCES.md">Alle durchsuchten Quellen</a></p>]]></content:encoded>
+      <link>https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W51.md</link>
+      <guid isPermaLink="false">ghostwriter-ai-2026-W51</guid>
+      <pubDate>Sun, 20 Dec 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/episodes/2026-W51-de.mp3?v=1377196" length="1377196" type="audio/mpeg"/>
+      <itunes:duration>00:02:52</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>KW 50 · 7.–13. Dezember 2026: Claude-Verbot für Kryptoanalyse, Anthropic warnt, Gerichtsentscheid zu KI-Modellen</title>
       <description>Zeitraum: 7.–13. Dezember 2026. Die Highlights der Woche in drei Minuten: Anthropic verbietet, Claude zum Knacken von Verschlüsselung zu nutzen, und stuft das Risiko automatisierter KI-Forschung als unsicher ein. Google öffnet seinen Gemini-Agenten für Modelle der Konkurrenz, und ein britisches Gericht entscheidet über KI-Modellgewichte. Dazu: Die EU setzt auf KI für die Cyberabwehr, und ein KI-gestützter Angriff trifft Abacus.

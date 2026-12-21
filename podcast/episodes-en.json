@@ -201,5 +201,67 @@
     "bytes": 1338044,
     "duration_seconds": 167,
     "pub_date": "Sun, 13 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "id": "2026-W51",
+    "title": "Week 51 · 14–20 December 2026: Claude blocks AI research, Google settlement, states sue AI firms",
+    "description": "Period: 14–20 December 2026. Anthropic will block research on pretraining language models, Google pays one billion dollars over Gemini for children, and OpenAI presents a proof for a Millennium Prize problem. Plus: four US states sue AI companies, the EU's top court is asked to rule on AI training and copyright, and Switzerland reports record cyberattacks using AI agents.",
+    "post": "posts/2026-W51.md",
+    "news": [
+      {
+        "region": "global",
+        "title": "Anthropic: Claude will block research on pretraining language models",
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      },
+      {
+        "region": "global",
+        "title": "Google: settlement with US trade regulator – schools and parents can choose AI-free search",
+        "url": "https://the-decoder.de/google-knickt-ein-schulen-und-eltern-koennen-kuenftig-ki-freie-suche-waehlen/"
+      },
+      {
+        "region": "global",
+        "title": "OpenAI: AI presents a proof for a Millennium Prize problem in mathematics",
+        "url": "https://github.com/openai/math/blob/main/history.md#december-19-2026"
+      },
+      {
+        "region": "global",
+        "title": "Anthropic: misuse of Claude for deceptive recruitment for Russia's war stopped",
+        "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+      },
+      {
+        "region": "global",
+        "title": "USA: four states sue AI companies and demand independent safety checks",
+        "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/16/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released"
+      },
+      {
+        "region": "europa",
+        "title": "German Federal Court of Justice: EU Court of Justice to clarify copyright in AI training",
+        "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17"
+      },
+      {
+        "region": "europa",
+        "title": "EU scientific panel: warning about self-improving AI",
+        "url": "https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement"
+      },
+      {
+        "region": "schweiz",
+        "title": "NCSC Switzerland: record cyberattacks on critical infrastructure, increasingly with AI agents",
+        "url": "https://www.netzwoche.ch/news/2026-12-17/mehr-gemeldete-cyberangriffe-denn-je-ki-agenten-verschaerfen-die-lage"
+      },
+      {
+        "region": "schweiz",
+        "title": "KOF and University of Zurich: generative AI drives up unemployment in Switzerland",
+        "url": "https://www.netzwoche.ch/news/2026-12-17/generative-ki-treibt-die-arbeitslosigkeit-in-der-schweiz-weiter-in-die-hoehe"
+      },
+      {
+        "region": "schweiz",
+        "title": "Proton: Geneva company launches its own AI agent for software development",
+        "url": "https://www.netzwoche.ch/news/2026-12-16/proton-lanciert-eigenen-ki-agenten-fuer-die-softwareentwicklung"
+      }
+    ],
+    "file": "episodes/2026-W51-en.mp3",
+    "bytes": 1314602,
+    "duration_seconds": 164,
+    "pub_date": "Sun, 20 Dec 2026 17:00:00 +0000"
   }
 ]

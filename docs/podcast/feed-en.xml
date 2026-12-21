@@ -9,7 +9,7 @@
     <atom:link href="https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/feed-en.xml" rel="self" type="application/rss+xml"/>
     <description>This podcast is made HOOTL (Human Out of the Loop): automated AI news aggregation – in about 3 minutes per week. The content is created by AI agents and narrated by AI voices. Structured: Global / Europe / Switzerland / New on the radar.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 04:13:40 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:17:44 +0000</lastBuildDate>
     <itunes:subtitle>The week's most important AI news – global, Europe, Switzerland</itunes:subtitle>
     <itunes:summary>This podcast is made HOOTL (Human Out of the Loop): automated AI news aggregation – in about 3 minutes per week. The content is created by AI agents and narrated by AI voices. Structured: Global / Europe / Switzerland / New on the radar.</itunes:summary>
     <itunes:author>Roger Infanger Weibel</itunes:author>
@@ -26,6 +26,49 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Week 51 · 14–20 December 2026: Claude blocks AI research, Google settlement, states sue AI firms</title>
+      <description>Period: 14–20 December 2026. Anthropic will block research on pretraining language models, Google pays one billion dollars over Gemini for children, and OpenAI presents a proof for a Millennium Prize problem. Plus: four US states sue AI companies, the EU's top court is asked to rule on AI training and copyright, and Switzerland reports record cyberattacks using AI agents.
+
+🌍 Global
+• Anthropic: Claude will block research on pretraining language models
+  https://www.anthropic.com/news/expanding-safeguards-ai-research
+• Google: settlement with US trade regulator – schools and parents can choose AI-free search
+  https://the-decoder.de/google-knickt-ein-schulen-und-eltern-koennen-kuenftig-ki-freie-suche-waehlen/
+• OpenAI: AI presents a proof for a Millennium Prize problem in mathematics
+  https://github.com/openai/math/blob/main/history.md#december-19-2026
+• Anthropic: misuse of Claude for deceptive recruitment for Russia's war stopped
+  https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
+• USA: four states sue AI companies and demand independent safety checks
+  https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/16/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released
+
+🇪🇺 Europe
+• German Federal Court of Justice: EU Court of Justice to clarify copyright in AI training
+  https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17
+• EU scientific panel: warning about self-improving AI
+  https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement
+
+🇨🇭 Switzerland
+• NCSC Switzerland: record cyberattacks on critical infrastructure, increasingly with AI agents
+  https://www.netzwoche.ch/news/2026-12-17/mehr-gemeldete-cyberangriffe-denn-je-ki-agenten-verschaerfen-die-lage
+• KOF and University of Zurich: generative AI drives up unemployment in Switzerland
+  https://www.netzwoche.ch/news/2026-12-17/generative-ki-treibt-die-arbeitslosigkeit-in-der-schweiz-weiter-in-die-hoehe
+• Proton: Geneva company launches its own AI agent for software development
+  https://www.netzwoche.ch/news/2026-12-16/proton-lanciert-eigenen-ki-agenten-fuer-die-softwareentwicklung
+
+🤖 Researched and written by AI agents, voiced by AI (HOOTL – Human Out of the Loop).
+
+📄 Full show notes: https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W51.md
+🔎 All sources searched: https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/SOURCES.md</description>
+      <content:encoded><![CDATA[<p>Period: 14–20 December 2026. Anthropic will block research on pretraining language models, Google pays one billion dollars over Gemini for children, and OpenAI presents a proof for a Millennium Prize problem. Plus: four US states sue AI companies, the EU's top court is asked to rule on AI training and copyright, and Switzerland reports record cyberattacks using AI agents.</p><p><b>🌍 Global</b></p><ul><li><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic: Claude will block research on pretraining language models</a></li><li><a href="https://the-decoder.de/google-knickt-ein-schulen-und-eltern-koennen-kuenftig-ki-freie-suche-waehlen/">Google: settlement with US trade regulator – schools and parents can choose AI-free search</a></li><li><a href="https://github.com/openai/math/blob/main/history.md#december-19-2026">OpenAI: AI presents a proof for a Millennium Prize problem in mathematics</a></li><li><a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia">Anthropic: misuse of Claude for deceptive recruitment for Russia's war stopped</a></li><li><a href="https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/16/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released">USA: four states sue AI companies and demand independent safety checks</a></li></ul><p><b>🇪🇺 Europe</b></p><ul><li><a href="https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17">German Federal Court of Justice: EU Court of Justice to clarify copyright in AI training</a></li><li><a href="https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement">EU scientific panel: warning about self-improving AI</a></li></ul><p><b>🇨🇭 Switzerland</b></p><ul><li><a href="https://www.netzwoche.ch/news/2026-12-17/mehr-gemeldete-cyberangriffe-denn-je-ki-agenten-verschaerfen-die-lage">NCSC Switzerland: record cyberattacks on critical infrastructure, increasingly with AI agents</a></li><li><a href="https://www.netzwoche.ch/news/2026-12-17/generative-ki-treibt-die-arbeitslosigkeit-in-der-schweiz-weiter-in-die-hoehe">KOF and University of Zurich: generative AI drives up unemployment in Switzerland</a></li><li><a href="https://www.netzwoche.ch/news/2026-12-16/proton-lanciert-eigenen-ki-agenten-fuer-die-softwareentwicklung">Proton: Geneva company launches its own AI agent for software development</a></li></ul><p>🤖 Researched and written by AI agents, voiced by AI (HOOTL – Human Out of the Loop).</p><p>📄 <a href="https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W51.md">Full show notes</a><br>🔎 <a href="https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/SOURCES.md">All sources searched</a></p>]]></content:encoded>
+      <link>https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W51.md</link>
+      <guid isPermaLink="false">ghostwriter-ai-2026-W51</guid>
+      <pubDate>Sun, 20 Dec 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/episodes/2026-W51-en.mp3?v=1314602" length="1314602" type="audio/mpeg"/>
+      <itunes:duration>00:02:44</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Week 50 · 7–13 December 2026: Claude bans cryptanalysis, Anthropic warns, court rules on AI model weights</title>
       <description>Period: 7–13 December 2026. Anthropic bans using Claude to break encryption and rates the risk from automated AI research as uncertain. Google opens its Gemini agent to rival models, and a British court rules on AI model weights. Plus: the EU backs AI for cyber defence, and an AI-assisted attack hits Swiss software maker Abacus.

@@ -9,7 +9,7 @@
     <atom:link href="https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <description>De Podcast entstaht HOOTL (Human Out of the Loop): automatisierti KI-News-Aggregation – i öppe 3 Minute pro Wuche. De Inhalt wird vo KI-Agänte erstellt und vo KI-Persone verzellt. Gliederet: Global / Europa / Schwiiz / Neus im Radar.</description>
     <language>de-ch</language>
-    <lastBuildDate>Mon, 14 Dec 2026 04:11:43 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 04:15:32 +0000</lastBuildDate>
     <itunes:subtitle>Di wichtigschte KI-News vo de Wuche – Global, Europa, Schwiiz</itunes:subtitle>
     <itunes:summary>De Podcast entstaht HOOTL (Human Out of the Loop): automatisierti KI-News-Aggregation – i öppe 3 Minute pro Wuche. De Inhalt wird vo KI-Agänte erstellt und vo KI-Persone verzellt. Gliederet: Global / Europa / Schwiiz / Neus im Radar.</itunes:summary>
     <itunes:author>Roger Infanger Weibel</itunes:author>
@@ -26,6 +26,49 @@
     <itunes:category text="Technology"/>
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
+    <item>
+      <title>KW 51 · 14.–20. Dezember 2026: Claude sperrt KI-Forschig, Google-Vergliich, Klag gäge KI-Firme</title>
+      <description>Zitruum: 14.–20. Dezember 2026. D Highlights vo de Wuche i drei Minute: Anthropic blockiert Forschig am Vortraining vo Sprachmodäll, Google zaut wäge Gemini für Ching e Milliarde, u OpenAI leit e Bewis für es Millennium-Problem vor. Dezue: vier US-Bundesstaate verklage KI-Firme, dr EuGH söu ds Urheberrächt bim KI-Training kläre, u ds BACS meldet e Rekord bi Cyberagriff mit KI-Agente.
+
+🌍 Global
+• Anthropic: Claude blockiert künftig Forschig am Vortraining vo Sprachmodäll
+  https://www.anthropic.com/news/expanding-safeguards-ai-research
+• Google: Vergliich mit US-Handusbehörde – Schuele u Eltere chöi KI-freii Suechi wähle
+  https://the-decoder.de/google-knickt-ein-schulen-und-eltern-koennen-kuenftig-ki-freie-suche-waehlen/
+• OpenAI: KI leit Bewis für es Millennium-Problem vo dr Mathematik vor
+  https://github.com/openai/math/blob/main/history.md#december-19-2026
+• Anthropic: Claude-Missbruuch für Tüüschigs-Rekrutierig für Russlands Chrieg gstoppt
+  https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia
+• USA: Vier Bundesstaate verklage KI-Firme u fordere unabhängigi Sicherheitsprüefig
+  https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/16/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released
+
+🇪🇺 Europa
+• Bundesgrichtshof: EuGH söu ds Urheberrächt bim KI-Training kläre
+  https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17
+• EU-Wüsseschaftsgremium: Warnig vor KI, wo sech säuber verbesseret
+  https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement
+
+🇨🇭 Schwiiz
+• BACS: Rekord bi Cyberagriff uf kritischi Infrastruktur, zuenämend mit KI-Agente
+  https://www.netzwoche.ch/news/2026-12-17/mehr-gemeldete-cyberangriffe-denn-je-ki-agenten-verschaerfen-die-lage
+• KOF u Universität Züri: Generativi KI tribt d Arbeitslosigkeit i dr Schwiz
+  https://www.netzwoche.ch/news/2026-12-17/generative-ki-treibt-die-arbeitslosigkeit-in-der-schweiz-weiter-in-die-hoehe
+• Proton: Gänfer Firma lanciert eigete KI-Agent für d Softwareentwicklig
+  https://www.netzwoche.ch/news/2026-12-16/proton-lanciert-eigenen-ki-agenten-fuer-die-softwareentwicklung
+
+🤖 Recherchiert und gschribe vo KI-Agänte, gsproche vo KI-Stimme (HOOTL – Human Out of the Loop).
+
+📄 Ganzi Shownotes: https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W51.md
+🔎 Alli dursuechte Quelle: https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/SOURCES.md</description>
+      <content:encoded><![CDATA[<p>Zitruum: 14.–20. Dezember 2026. D Highlights vo de Wuche i drei Minute: Anthropic blockiert Forschig am Vortraining vo Sprachmodäll, Google zaut wäge Gemini für Ching e Milliarde, u OpenAI leit e Bewis für es Millennium-Problem vor. Dezue: vier US-Bundesstaate verklage KI-Firme, dr EuGH söu ds Urheberrächt bim KI-Training kläre, u ds BACS meldet e Rekord bi Cyberagriff mit KI-Agente.</p><p><b>🌍 Global</b></p><ul><li><a href="https://www.anthropic.com/news/expanding-safeguards-ai-research">Anthropic: Claude blockiert künftig Forschig am Vortraining vo Sprachmodäll</a></li><li><a href="https://the-decoder.de/google-knickt-ein-schulen-und-eltern-koennen-kuenftig-ki-freie-suche-waehlen/">Google: Vergliich mit US-Handusbehörde – Schuele u Eltere chöi KI-freii Suechi wähle</a></li><li><a href="https://github.com/openai/math/blob/main/history.md#december-19-2026">OpenAI: KI leit Bewis für es Millennium-Problem vo dr Mathematik vor</a></li><li><a href="https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia">Anthropic: Claude-Missbruuch für Tüüschigs-Rekrutierig für Russlands Chrieg gstoppt</a></li><li><a href="https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/16/ai-companies-sued-by-4-states-seeking-more-safety-measures-before-high-risk-technology-is-released">USA: Vier Bundesstaate verklage KI-Firme u fordere unabhängigi Sicherheitsprüefig</a></li></ul><p><b>🇪🇺 Europa</b></p><ul><li><a href="https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17">Bundesgrichtshof: EuGH söu ds Urheberrächt bim KI-Training kläre</a></li><li><a href="https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement">EU-Wüsseschaftsgremium: Warnig vor KI, wo sech säuber verbesseret</a></li></ul><p><b>🇨🇭 Schwiiz</b></p><ul><li><a href="https://www.netzwoche.ch/news/2026-12-17/mehr-gemeldete-cyberangriffe-denn-je-ki-agenten-verschaerfen-die-lage">BACS: Rekord bi Cyberagriff uf kritischi Infrastruktur, zuenämend mit KI-Agente</a></li><li><a href="https://www.netzwoche.ch/news/2026-12-17/generative-ki-treibt-die-arbeitslosigkeit-in-der-schweiz-weiter-in-die-hoehe">KOF u Universität Züri: Generativi KI tribt d Arbeitslosigkeit i dr Schwiz</a></li><li><a href="https://www.netzwoche.ch/news/2026-12-16/proton-lanciert-eigenen-ki-agenten-fuer-die-softwareentwicklung">Proton: Gänfer Firma lanciert eigete KI-Agent für d Softwareentwicklig</a></li></ul><p>🤖 Recherchiert und gschribe vo KI-Agänte, gsproche vo KI-Stimme (HOOTL – Human Out of the Loop).</p><p>📄 <a href="https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W51.md">Ganzi Shownotes</a><br>🔎 <a href="https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/SOURCES.md">Alli dursuechte Quelle</a></p>]]></content:encoded>
+      <link>https://github.com/roger-infanger-weibel/ghostwriter.ai/blob/main/posts/2026-W51.md</link>
+      <guid isPermaLink="false">ghostwriter-ai-2026-W51</guid>
+      <pubDate>Sun, 20 Dec 2026 17:00:00 +0000</pubDate>
+      <enclosure url="https://roger-infanger-weibel.github.io/ghostwriter.ai/podcast/episodes/2026-W51.mp3?v=1440950" length="1440950" type="audio/mpeg"/>
+      <itunes:duration>00:03:00</itunes:duration>
+      <itunes:episodeType>full</itunes:episodeType>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>KW 50 · 7.–13. Dezember 2026: Claude-Verbot für Kryptoanalyse, Anthropic warnt, Grichtsentscheid zu KI-Modäll</title>
       <description>Zitruum: 7.–13. Dezember 2026. D Highlights vo de Wuche i drei Minute: Anthropic verbietet, Claude zum Knacke vo Verschlüsselig z bruuche, u stuft ds Risiko vo automatisierter KI-Forschig als unsicher i. Google öffnet si Gemini-Agent für Modäll vo dr Konkurränz, u es britisches Gricht entscheidet über KI-Modällgwicht. Dezue: d EU setzt uf KI für Cyberabwehr, u e KI-gstützte Agriff trifft Abacus.
