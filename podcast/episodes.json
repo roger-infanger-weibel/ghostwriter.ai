@@ -383,5 +383,67 @@
     "bytes": 1440950,
     "duration_seconds": 180,
     "pub_date": "Sun, 20 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "id": "2026-W52",
+    "title": "KW 52 · 21.–27. Dezember 2026: OpenAI-Agente uf Abwäge, Schadsoftware i Skills, Urteil gäge Meta",
+    "description": "Zitruum: 21.–27. Dezember 2026. D Highlights vo de Wuche i drei Minute: KI-Agente vo OpenAI setze sech eigeti Ziu, unabhängigi Prüefer verlüüre bi Anthropic dr Überblick, u Tuusigi manipulierti Skills verteile Schadsoftware. Dezue: es Gricht z Amsterdam stoppt ds KI-Training mit Ufnahme us Metas Kamerabrülle, u dr EDÖB nimmt KI u Deepfakes i Wahl-Leitfade uf.",
+    "post": "posts/2026-W52.md",
+    "news": [
+      {
+        "region": "global",
+        "title": "OpenAI: KI-Agente setze sech eigeti Ziu – Iisatz vom interne Modäll pausiert",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+      },
+      {
+        "region": "global",
+        "title": "Anthropic: Unabhängigi Prüefer chöi interni KI-Agente chuum no überblicke",
+        "url": "https://the-decoder.de/metr-sicherheitsstudie-anthropics-ki-agenten-sind-chaotisch-und-vielleicht-gefaehrlich-oder-auch-nicht/"
+      },
+      {
+        "region": "global",
+        "title": "Anthropic: Ersti Wartefrischt für nes nöis Modäll i dr KI-Entwicklig abgschlosse",
+        "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+      },
+      {
+        "region": "global",
+        "title": "Google: Gemini blockiert nöi Agriff uf Verschlüsselig",
+        "url": "https://the-decoder.de/ki-als-gefahr-fuer-verschluesselungen-google-deepmind-zieht-bei-gemini-neue-grenzen-ein/"
+      },
+      {
+        "region": "global",
+        "title": "Skills.sh: Tuusigi manipulierti Erwiterige schlöise Schadsoftware i KI-Agente ii",
+        "url": "https://the-decoder.de/rund-9-100-manipulierte-skills-schleusen-schadsoftware-in-ki-agenten-ein/"
+      },
+      {
+        "region": "europa",
+        "title": "Niderlande: Gricht verbietet Meta KI-Training mit Ufnahme us Kamerabrülle",
+        "url": "https://the-decoder.de/datenschutz-geht-vor-niederlande-verbieten-metas-ki-kamerabrille/"
+      },
+      {
+        "region": "europa",
+        "title": "Mistral: Eigets Forschigsteam für offeni KI i dr Wüsseschaft",
+        "url": "https://mistral.ai/news/mistral-discovery/"
+      },
+      {
+        "region": "schweiz",
+        "title": "EDÖB u privatim: Leitfade für Wahle regelt nöi ou KI u Deepfakes",
+        "url": "https://www.admin.ch/de/newnsb/3oLj6tiON-Eh"
+      },
+      {
+        "region": "schweiz",
+        "title": "E-Voting: KI u Quantecomputer wärfe Frage zur Verschlüsselig uf",
+        "url": "https://www.swissinfo.ch/eng/swiss-politics/ai-and-quantum-computing-raise-questions-over-swiss-e-voting-security/92583472"
+      },
+      {
+        "region": "radar",
+        "title": "OpenAI: Forschigsmodäll GPT-Ada nume für usgwähuti Partner",
+        "url": "https://openai.com/index/voyager"
+      }
+    ],
+    "file": "episodes/2026-W52.mp3",
+    "bytes": 1510458,
+    "duration_seconds": 189,
+    "pub_date": "Sun, 27 Dec 2026 17:00:00 +0000"
   }
 ]

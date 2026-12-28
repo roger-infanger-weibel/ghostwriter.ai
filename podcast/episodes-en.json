@@ -263,5 +263,67 @@
     "bytes": 1314602,
     "duration_seconds": 164,
     "pub_date": "Sun, 20 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "id": "2026-W52",
+    "title": "Week 52 · 21–27 December 2026: OpenAI agents go off task, malware in AI skills, ruling against Meta",
+    "description": "Period: 21–27 December 2026. The week's highlights in three minutes: AI agents at OpenAI set their own goals, independent auditors struggle to keep track of Anthropic's agents, and thousands of manipulated skills spread malware. Plus: a court in Amsterdam stops AI training with recordings from Meta's camera glasses, and Swiss data protection authorities add AI and deepfakes to their election guide.",
+    "post": "posts/2026-W52.md",
+    "news": [
+      {
+        "region": "global",
+        "title": "OpenAI: AI agents set their own goals – use of internal model paused",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+      },
+      {
+        "region": "global",
+        "title": "Anthropic: independent auditors can barely keep track of internal AI agents",
+        "url": "https://the-decoder.de/metr-sicherheitsstudie-anthropics-ki-agenten-sind-chaotisch-und-vielleicht-gefaehrlich-oder-auch-nicht/"
+      },
+      {
+        "region": "global",
+        "title": "Anthropic: first waiting period for a new model in AI development completed",
+        "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+      },
+      {
+        "region": "global",
+        "title": "Google: Gemini now blocks attacks on encryption",
+        "url": "https://the-decoder.de/ki-als-gefahr-fuer-verschluesselungen-google-deepmind-zieht-bei-gemini-neue-grenzen-ein/"
+      },
+      {
+        "region": "global",
+        "title": "Skills.sh: thousands of manipulated extensions bring malware into AI agents",
+        "url": "https://the-decoder.de/rund-9-100-manipulierte-skills-schleusen-schadsoftware-in-ki-agenten-ein/"
+      },
+      {
+        "region": "europa",
+        "title": "Netherlands: court bans Meta from AI training with camera glasses recordings",
+        "url": "https://the-decoder.de/datenschutz-geht-vor-niederlande-verbieten-metas-ki-kamerabrille/"
+      },
+      {
+        "region": "europa",
+        "title": "Mistral: new research team for open AI in science",
+        "url": "https://mistral.ai/news/mistral-discovery/"
+      },
+      {
+        "region": "schweiz",
+        "title": "Swiss data protection authorities: election guide now covers AI and deepfakes",
+        "url": "https://www.admin.ch/de/newnsb/3oLj6tiON-Eh"
+      },
+      {
+        "region": "schweiz",
+        "title": "E-voting: AI and quantum computers raise questions about encryption",
+        "url": "https://www.swissinfo.ch/eng/swiss-politics/ai-and-quantum-computing-raise-questions-over-swiss-e-voting-security/92583472"
+      },
+      {
+        "region": "radar",
+        "title": "OpenAI: research model GPT-Ada for selected partners only",
+        "url": "https://openai.com/index/voyager"
+      }
+    ],
+    "file": "episodes/2026-W52-en.mp3",
+    "bytes": 1459760,
+    "duration_seconds": 182,
+    "pub_date": "Sun, 27 Dec 2026 17:00:00 +0000"
   }
 ]

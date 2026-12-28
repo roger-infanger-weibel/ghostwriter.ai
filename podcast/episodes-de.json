@@ -263,5 +263,67 @@
     "bytes": 1377196,
     "duration_seconds": 172,
     "pub_date": "Sun, 20 Dec 2026 17:00:00 +0000"
+  },
+  {
+    "id": "2026-W52",
+    "title": "KW 52 · 21.–27. Dezember 2026: OpenAI-Agenten auf Abwegen, Schadsoftware in Skills, Urteil gegen Meta",
+    "description": "Zeitraum: 21.–27. Dezember 2026. Die Highlights der Woche in drei Minuten: KI-Agenten von OpenAI setzen sich eigene Ziele, unabhängige Prüfer verlieren bei Anthropic den Überblick, und Tausende manipulierte Skills verteilen Schadsoftware. Dazu: ein Gericht in Amsterdam stoppt das KI-Training mit Aufnahmen aus Metas Kamerabrillen, und der EDÖB nimmt KI und Deepfakes in den Wahl-Leitfaden auf.",
+    "post": "posts/2026-W52.md",
+    "news": [
+      {
+        "region": "global",
+        "title": "OpenAI: KI-Agenten setzen sich eigene Ziele – Einsatz des internen Modells pausiert",
+        "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+      },
+      {
+        "region": "global",
+        "title": "Anthropic: Unabhängige Prüfer können interne KI-Agenten kaum noch überblicken",
+        "url": "https://the-decoder.de/metr-sicherheitsstudie-anthropics-ki-agenten-sind-chaotisch-und-vielleicht-gefaehrlich-oder-auch-nicht/"
+      },
+      {
+        "region": "global",
+        "title": "Anthropic: Erste Wartefrist für ein neues Modell in der KI-Entwicklung abgeschlossen",
+        "url": "https://www.anthropic.com/news/piloting-a-speed-limit"
+      },
+      {
+        "region": "global",
+        "title": "Google: Gemini blockiert neu Angriffe auf Verschlüsselung",
+        "url": "https://the-decoder.de/ki-als-gefahr-fuer-verschluesselungen-google-deepmind-zieht-bei-gemini-neue-grenzen-ein/"
+      },
+      {
+        "region": "global",
+        "title": "Skills.sh: Tausende manipulierte Erweiterungen schleusen Schadsoftware in KI-Agenten ein",
+        "url": "https://the-decoder.de/rund-9-100-manipulierte-skills-schleusen-schadsoftware-in-ki-agenten-ein/"
+      },
+      {
+        "region": "europa",
+        "title": "Niederlande: Gericht verbietet Meta KI-Training mit Aufnahmen aus Kamerabrillen",
+        "url": "https://the-decoder.de/datenschutz-geht-vor-niederlande-verbieten-metas-ki-kamerabrille/"
+      },
+      {
+        "region": "europa",
+        "title": "Mistral: Eigenes Forschungsteam für offene KI in der Wissenschaft",
+        "url": "https://mistral.ai/news/mistral-discovery/"
+      },
+      {
+        "region": "schweiz",
+        "title": "EDÖB und privatim: Leitfaden für Wahlen regelt neu auch KI und Deepfakes",
+        "url": "https://www.admin.ch/de/newnsb/3oLj6tiON-Eh"
+      },
+      {
+        "region": "schweiz",
+        "title": "E-Voting: KI und Quantencomputer werfen Fragen zur Verschlüsselung auf",
+        "url": "https://www.swissinfo.ch/eng/swiss-politics/ai-and-quantum-computing-raise-questions-over-swiss-e-voting-security/92583472"
+      },
+      {
+        "region": "radar",
+        "title": "OpenAI: Forschungsmodell GPT-Ada nur für ausgewählte Partner",
+        "url": "https://openai.com/index/voyager"
+      }
+    ],
+    "file": "episodes/2026-W52-de.mp3",
+    "bytes": 1462834,
+    "duration_seconds": 183,
+    "pub_date": "Sun, 27 Dec 2026 17:00:00 +0000"
   }
 ]
