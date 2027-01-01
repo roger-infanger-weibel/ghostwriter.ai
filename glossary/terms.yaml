@@ -1,5 +1,5 @@
 schema_version: 1
-last_rendered: '2026-12-08'
+last_rendered: '2027-01-01'
 last_migrated: '2026-09-03'
 terms:
 - id: kuenstliche-intelligenz
@@ -57,16 +57,17 @@ terms:
 - id: starke-ki
   category: 1-grundlagen-and-kernkonzepte
   status: active
-  term_de: Starke KI
-  term_en: General AI (AGI)
-  explanation_de: Eine theoretische KI, die jede kognitive Aufgabe so gut wie ein Mensch loesen kann.
-  explanation_en: A theoretical AI that could solve any cognitive task as well as a human.
-  context_de: Fernziel der Forschung.
-  context_en: A long-term research goal.
+  term_de: Starke KI / Künstliche allgemeine Intelligenz
+  term_en: Artificial General Intelligence (AGI)
+  explanation_de: Eine theoretische KI, die jede intellektuelle Aufgabe eines Menschen in allen Bereichen erfüllen kann.
+  explanation_en: A theoretical AI able to perform any intellectual task a human can, across all domains.
+  context_de: Fernziel der Forschung; existiert bisher nicht.
+  context_en: A long-term research goal; does not exist yet.
   sources:
   - https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025
   - https://our-languages.canada.ca/en/artificial-intelligence-terminology-concept-map-eng
-  updated: '2026-09-03'
+  - https://www.zendesk.de/blog/ai/generative-ai-glossary/
+  updated: '2027-01-01'
 - id: schwache-ki
   category: 1-grundlagen-and-kernkonzepte
   status: active
@@ -133,7 +134,7 @@ terms:
   updated: '2026-09-03'
 - id: kuenstliche-allgemeine-intelligenz
   category: 1-grundlagen-and-kernkonzepte
-  status: active
+  status: deprecated
   term_de: Künstliche allgemeine Intelligenz
   term_en: Artificial General Intelligence (AGI)
   explanation_de: Eine theoretische KI, die jede intellektuelle Aufgabe eines Menschen in allen Bereichen
@@ -143,7 +144,7 @@ terms:
   context_en: Considered the "holy grail" of AI research; does not exist yet today.
   sources:
   - https://www.zendesk.de/blog/ai/generative-ai-glossary/
-  updated: '2026-09-03'
+  updated: '2027-01-01'
 - id: basismodell
   category: 2-technik,-architektur-and-sprachverarbeitung-nlp
   status: active
@@ -526,6 +527,19 @@ terms:
   - https://arxiv.org/abs/2506.02153
   - https://huggingface.co/blog/smollm
   updated: '2026-12-08'
+- id: modellgewichte
+  category: 2-technik,-architektur-and-sprachverarbeitung-nlp
+  status: active
+  term_de: Modellgewichte
+  term_en: Model Weights
+  explanation_de: Die im Training gelernten Zahlenwerte eines KI-Modells, in denen sein Wissen und seine Fähigkeiten gespeichert sind.
+  explanation_en: The numerical values an AI model learns during training, which encode its knowledge and capabilities.
+  context_de: Wer die Gewichte besitzt, kann das Modell selbst betreiben; deshalb sind Diebstahlschutz, Offenlegung und Urheberrecht umstrittene Themen.
+  context_en: Anyone holding the weights can run the model independently, which makes theft protection, open release, and copyright contested issues.
+  sources:
+  - https://www.anthropic.com/news/activating-asl3-protections
+  - https://www.anthropic.com/news/risk-report-updates
+  updated: '2027-01-01'
 - id: pre-training
   category: 3-training,-anpassung-and-daten
   status: active
@@ -618,8 +632,9 @@ terms:
   context_de: Hilft Modellen, robuster und genauer zu werden, indem die Vielfalt der Beispiele künstlich
     erhöht wird.
   context_en: Helps models become more robust and accurate by artificially increasing example variety.
-  sources: []
-  updated: '2026-09-03'
+  sources:
+  - https://arxiv.org/abs/2204.08610
+  updated: '2027-01-01'
 - id: dpo
   category: 3-training,-anpassung-and-daten
   status: active
@@ -1138,8 +1153,9 @@ terms:
   context_de: Im Gegensatz zu isolierten Industrierobotern sind diese für die Interaktion im selben Arbeitsbereich
     gedacht.
   context_en: Unlike isolated industrial robots, these are meant to share the same workspace.
-  sources: []
-  updated: '2026-09-03'
+  sources:
+  - https://arxiv.org/abs/2307.01886
+  updated: '2027-01-01'
 - id: gesichtserkennung
   category: 5-computer-vision-and-robotik
   status: active
@@ -1350,8 +1366,9 @@ terms:
   explanation_en: A binding set of rules (mandates, approvals, controls) for AI use within a company.
   context_de: Garantiert eine rechtssichere und ethische Nutzung von KI-Modellen.
   context_en: Guarantees legally sound and ethical use of AI models.
-  sources: []
-  updated: '2026-09-03'
+  sources:
+  - https://arxiv.org/abs/2401.10896
+  updated: '2027-01-01'
 - id: ki-kompetenz
   category: 6-sicherheit,-ethik-and-recht
   status: active
@@ -1401,6 +1418,44 @@ terms:
   sources:
   - https://platform.claude.com/docs/en/build-with-claude/zero-data-retention
   updated: '2026-12-01'
+- id: rekursive-selbstverbesserung
+  category: 6-sicherheit,-ethik-and-recht
+  status: active
+  term_de: Rekursive Selbstverbesserung (RSI)
+  term_en: Recursive Self-Improvement (RSI)
+  explanation_de: KI-Systeme entwickeln eigenständig leistungsfähigere Nachfolger, die ihrerseits wieder bessere Systeme bauen.
+  explanation_en: AI systems autonomously develop more capable successors, which in turn build even better systems.
+  context_de: Gilt als Risiko für einen Kontrollverlust, weil menschliche Aufsicht mit dem Entwicklungstempo nicht mehr Schritt halten könnte.
+  context_en: Seen as a loss-of-control risk because human oversight might no longer keep pace with development.
+  sources:
+  - https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement
+  - https://www.anthropic.com/news/risk-report-updates
+  updated: '2027-01-01'
+- id: post-quanten-kryptografie
+  category: 6-sicherheit,-ethik-and-recht
+  status: active
+  term_de: Post-Quanten-Kryptografie (PQC)
+  term_en: Post-Quantum Cryptography (PQC)
+  explanation_de: Verschlüsselungsverfahren, die Angriffen von herkömmlichen Computern und von Quantencomputern standhalten sollen.
+  explanation_en: Encryption methods designed to withstand attacks from both classical and quantum computers.
+  context_de: Die Umstellung gewinnt an Dringlichkeit, seit KI-Modelle Schwächen in verbreiteten Verschlüsselungsverfahren gefunden haben.
+  context_en: Migration has become more urgent since AI models found weaknesses in widely used cryptography.
+  sources:
+  - https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography
+  - https://openai.com/index/joint-statement-recent-advances-cryptography
+  updated: '2027-01-01'
+- id: text-und-data-mining
+  category: 6-sicherheit,-ethik-and-recht
+  status: active
+  term_de: Text- und Data-Mining (TDM)
+  term_en: Text and Data Mining (TDM)
+  explanation_de: Automatisierte Auswertung digitaler Texte und Daten, um Muster, Trends und Zusammenhänge zu gewinnen.
+  explanation_en: Automated analysis of digital text and data to derive patterns, trends, and correlations.
+  context_de: Das EU-Urheberrecht erlaubt es unter Bedingungen; ob das Training von KI-Modellen darunter fällt, ist gerichtlich umstritten.
+  context_en: EU copyright law permits it under certain conditions; whether AI model training qualifies is disputed in court.
+  sources:
+  - https://eur-lex.europa.eu/eli/dir/2019/790/oj
+  updated: '2027-01-01'
 - id: industrie-4.0
   category: 7-industrie,-medizin-and-spezifikationen
   status: active
@@ -1495,8 +1550,9 @@ terms:
   context_de: Hilft in der Industrie, Ausfallzeiten zu minimieren und die Lebensdauer von Maschinen zu
     erhöhen.
   context_en: Helps industry minimize downtime and extend the life of machines.
-  sources: []
-  updated: '2026-09-03'
+  sources:
+  - https://arxiv.org/abs/1912.07383
+  updated: '2027-01-01'
 - id: robotische-prozessautomatisierung
   category: 7-industrie,-medizin-and-spezifikationen
   status: active
@@ -1506,8 +1562,9 @@ terms:
   explanation_en: Software robots that automate structured, repetitive digital tasks on a PC.
   context_de: Entlastet Mitarbeiter von monotonen Klick-Aufgaben in der Verwaltung oder im Kundensupport.
   context_en: Frees staff from monotonous clicking tasks in admin or customer support.
-  sources: []
-  updated: '2026-09-03'
+  sources:
+  - https://arxiv.org/abs/2204.00751
+  updated: '2027-01-01'
 - id: kognitives-computing
   category: 7-industrie,-medizin-and-spezifikationen
   status: active
@@ -1519,8 +1576,9 @@ terms:
   context_de: Bietet verbesserte Funktionalität und Anpassungsfähigkeit in Bereichen wie dem Finanzwesen
     oder HR.
   context_en: Offers improved functionality and adaptability in areas like finance or HR.
-  sources: []
-  updated: '2026-09-03'
+  sources:
+  - https://arxiv.org/abs/2201.05945
+  updated: '2027-01-01'
 - id: ki-stueckliste
   category: 7-industrie,-medizin-and-spezifikationen
   status: active
@@ -1532,8 +1590,9 @@ terms:
   context_de: Dient der Transparenz und Sicherheit, um genau zu wissen, welche Modelle und Daten verwendet
     wurden.
   context_en: Provides transparency and security about exactly which models and data were used.
-  sources: []
-  updated: '2026-09-03'
+  sources:
+  - https://arxiv.org/abs/2504.16743
+  updated: '2027-01-01'
 - id: parameter
   category: 8-hardware-and-kennzahlen
   status: active
@@ -1607,5 +1666,6 @@ terms:
   context_de: Reduziert Latenzzeiten und erhöht den Datenschutz, da keine Daten in die Cloud gesendet
     werden müssen.
   context_en: Reduces latency and improves privacy, since no data has to be sent to the cloud.
-  sources: []
-  updated: '2026-09-03'
+  sources:
+  - https://arxiv.org/abs/2503.06027
+  updated: '2027-01-01'
