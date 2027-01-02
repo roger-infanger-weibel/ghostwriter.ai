@@ -1,6 +1,6 @@
 # AI Glossary
 
-Generated from glossary/terms.yaml – as of 2026-12-08.  
+Generated from glossary/terms.yaml – as of 2027-01-01.  
 Changes please via PR in the repo, not directly in the Wiki.
 
 ## 1. Fundamentals & Core Concepts
@@ -27,13 +27,12 @@ graph TD
 | Machine Learning (ML) | Maschinelles Lernen | Systems learn automatically from patterns in data instead of being explicitly programmed. | A subset of AI. | [1](https://www.ki.nrw/ki-schluesselbegriffe/), [2](https://www.coursera.org/de-DE/articles/ai-vs-deep-learning-vs-machine-learning-beginners-guide) |
 | Deep Learning (DL) | Tiefes Lernen | ML using artificial neural networks with many layers ("deep"). | A subset of ML. | [1](https://www.coursera.org/de-DE/articles/ai-vs-deep-learning-vs-machine-learning-beginners-guide), [2](https://www.ibm.com/topics/deep-learning) |
 | Generative AI (GenAI) | Generative KI | A form of AI that creates new content (text, images, music, code). | A branch of AI. | [1](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [2](https://digitaleneuordnung.de/blog/ki-begriffe) |
-| General AI (AGI) | Starke KI | A theoretical AI that could solve any cognitive task as well as a human. | A long-term research goal. | [1](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [2](https://our-languages.canada.ca/en/artificial-intelligence-terminology-concept-map-eng) |
+| Artificial General Intelligence (AGI) | Starke KI / Künstliche allgemeine Intelligenz | A theoretical AI able to perform any intellectual task a human can, across all domains. | A long-term research goal; does not exist yet. | [1](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [2](https://our-languages.canada.ca/en/artificial-intelligence-terminology-concept-map-eng), [3](https://www.zendesk.de/blog/ai/generative-ai-glossary/) |
 | Narrow AI (ANI) | Schwache KI | AI optimized for one very specific task (e.g. chess). | Almost all of today's systems. | [1](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [2](https://www.din.de/resource/blob/772610/e96445ca1cbb372071981604ca9f07a2/normungsroadmap-ki-data.pdf) |
 | Superintelligence (ASI) | Superintelligenz | An AI that far exceeds human intelligence in every domain. | Theoretically follows AGI. | [1](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
 | Singularity | Singularitaet | The point at which AI improves itself so fast that humans can no longer keep up. | A future scenario (around 2045). | [1](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
 | Turing Test | Turing-Test | A 1950 test: can an AI convince a human it is human in chat? | A historical benchmark for intelligence. | [1](https://www.ki.nrw/ki-schluesselbegriffe/), [2](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
 | Algorithm | Algorithmus | A precise, step-by-step procedure for solving a task. | The mathematical basis of every piece of software. | [1](https://www.ki.nrw/ki-schluesselbegriffe/), [2](https://www.din.de/resource/blob/772610/e96445ca1cbb372071981604ca9f07a2/normungsroadmap-ki-data.pdf) |
-| Artificial General Intelligence (AGI) | Künstliche allgemeine Intelligenz | A theoretical AI able to perform any intellectual task a human can, across all domains. | Considered the "holy grail" of AI research; does not exist yet today. | [1](https://www.zendesk.de/blog/ai/generative-ai-glossary/) |
 
 ## 2. Technology, Architecture & NLP
 
@@ -86,6 +85,7 @@ graph LR
 | Large Quantitative Model (LQM) | Grosses quantitatives Modell (LQM) | An AI model trained on physical, chemical, and mathematical equations and measured data instead of text, in order to simulate real-world systems precisely. | Complements language models where exact numbers matter, such as drug discovery, materials research, or finance; the term is so far coined mainly by SandboxAQ. | [1](https://www.sandboxaq.com/lqm), [2](https://huggingface.co/SandboxAQ) |
 | World Model | Weltmodell | An AI model that learns an internal representation of its environment and predicts how it will change in response to a given action. | Seen as a foundation for robots and agents that plan rather than just continue text; the exact definition is still debated in research. | [1](https://arxiv.org/abs/1803.10122) |
 | Small Language Model (SLM) | Kleines Sprachmodell (SLM) | A language model with relatively few parameters that can run on a laptop, smartphone, or single server. | Cheaper, faster, and more privacy-friendly than large models, and sufficient for many well-defined agent tasks. | [1](https://arxiv.org/abs/2506.02153), [2](https://huggingface.co/blog/smollm) |
+| Model Weights | Modellgewichte | The numerical values an AI model learns during training, which encode its knowledge and capabilities. | Anyone holding the weights can run the model independently, which makes theft protection, open release, and copyright contested issues. | [1](https://www.anthropic.com/news/activating-asl3-protections), [2](https://www.anthropic.com/news/risk-report-updates) |
 
 ## 3. Training, Fine-Tuning & Data
 
@@ -114,7 +114,7 @@ graph TD
 | Unsupervised Learning | Unueberwachtes Lernen | The system searches for patterns on its own, without labels. | Used for clustering. | [1](https://www.ki.nrw/ki-schluesselbegriffe/), [2](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
 | Reinforcement Learning (RL) | Bestärkendes Lernen | A learning process in which an agent learns optimal strategies through rewards within a rule system. | Important for games and robotics, for example to reach complex goals like autonomous navigation. | [1](https://www.ki.nrw/ki-schluesselbegriffe/), [2](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
 | Overfitting | Überanpassung | A state where a model learns the training data so precisely that it no longer recognizes new patterns. | Makes the AI perform perfectly on known data but fail completely on new tasks. | [1](https://digitalzentrum-berlin.de/blog/ki-glossar), [2](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
-| Data Augmentation | Datenerweiterung | A process that generates new training data from existing data to improve performance. | Helps models become more robust and accurate by artificially increasing example variety. | – |
+| Data Augmentation | Datenerweiterung | A process that generates new training data from existing data to improve performance. | Helps models become more robust and accurate by artificially increasing example variety. | [1](https://arxiv.org/abs/2204.08610) |
 | Direct Preference Optimization | DPO | A more modern alignment method that needs no separate reward model. | An alternative to PPO in training. | [1](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
 | Low-Rank Adaptation | LoRA | Efficient fine-tuning in which only tiny parts of the model are changed. | Saves 99% of the compute resources. | [1](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025), [2](https://digitaleneuordnung.de/blog/ki-begriffe) |
 | QLoRA | QLoRA | A combination of LoRA and quantization for the most resource-efficient training. | Makes training possible on normal PCs. | [1](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
@@ -196,7 +196,7 @@ graph LR
 | Moravec's Paradox | Moravec-Paradox | The finding that what is hard for us (chess) is easy for AI, and vice versa. | Explains why progress in robotics is slow. | [1](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
 | Robotics | Robotik | A branch of AI that develops machines that physically interact with the real world. | Combines computer vision and machine learning so machines can act autonomously. | [1](https://joerg-loehr.com/ki-glossar) |
 | Physical AI | Physische KI | The stage at which software intelligence and hardware motor skills fully merge. | Lets robots perform real-world tasks autonomously and safely. | [1](https://joerg-loehr.com/ki-glossar) |
-| Cobots | Kollaborative Roboter | AI-controlled robots designed specifically to work directly alongside humans. | Unlike isolated industrial robots, these are meant to share the same workspace. | – |
+| Cobots | Kollaborative Roboter | AI-controlled robots designed specifically to work directly alongside humans. | Unlike isolated industrial robots, these are meant to share the same workspace. | [1](https://arxiv.org/abs/2307.01886) |
 | Facial Recognition | Gesichtserkennung | A computer-vision technology that identifies and verifies faces in images or video. | Used in security systems, smartphones, and social media. | [1](https://digitalzentrum-berlin.de/blog/ki-glossar) |
 | Large Behavior Model (LBM) | Grosses Verhaltensmodell (LBM) | A robotics foundation model that learns from many human demonstrations and turns camera images, body sensing, and language commands directly into robot movements. | Aims to teach robots new skills from only a few demonstrations, similar to how language models learn new tasks from a few examples. | [1](https://arxiv.org/abs/2507.05331) |
 
@@ -235,11 +235,14 @@ graph TD
 | C2PA | C2PA | A technical standard for digital provenance proof in images. | A tool in the fight against deepfakes. | [1](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
 | AI Watermarking | KI-Wasserzeichen | An invisible, machine-readable signal embedded in AI-generated content that proves its origin. | Required for AI providers in Europe under Article 50 of the EU AI Act. | [1](https://www.anthropic.com/news/claude-text-watermark) |
 | Model Drift | Model Drift | The decline in an AI's performance as the real world changes after training. | A problem during ongoing operation. | [1](https://mdai.ch/blog/von-llm-bis-halluzination/) |
-| AI Governance | KI-Governance | A binding set of rules (mandates, approvals, controls) for AI use within a company. | Guarantees legally sound and ethical use of AI models. | – |
+| AI Governance | KI-Governance | A binding set of rules (mandates, approvals, controls) for AI use within a company. | Guarantees legally sound and ethical use of AI models. | [1](https://arxiv.org/abs/2401.10896) |
 | AI Literacy | KI-Kompetenz | A person's ability to understand AI systems, their risks and limits, and use them responsibly. | Explicitly required as a training obligation for organizations under the EU AI Act. | [1](https://joerg-loehr.com/ki-glossar) |
 | Fundamental Rights Impact Assessment (FRIA) | Grundrechte-Folgenabschätzung (FRIA) | An assessment under Article 27 of the EU AI Act in which certain deployers of high-risk AI systems evaluate their impact on fundamental rights. | Defines what documentation deployers must prepare before putting high-risk AI into use. | [1](https://digital-strategy.ec.europa.eu/en/news/commission-seeks-feedback-draft-template-fundamental-rights-impact-assessment-under-ai-act) |
 | GPAI Model with Systemic Risk | GPAI-Modell mit systemischem Risiko | A general-purpose AI model that, under the EU AI Act, must meet additional obligations such as evaluations and risk management due to its high capabilities. | Applies to large foundation models from leading providers and shapes how the EU AI Office supervises them. | [1](https://digital-strategy.ec.europa.eu/en/news/call-participants-workshop-embedded-evaluations-gpai-models-systemic-risk) |
 | Zero Data Retention (ZDR) | Zero Data Retention (ZDR) | An arrangement under which an AI provider does not retain prompts and outputs after processing a request. | Important for sensitive data and privacy; not every model or feature is eligible for it. | [1](https://platform.claude.com/docs/en/build-with-claude/zero-data-retention) |
+| Recursive Self-Improvement (RSI) | Rekursive Selbstverbesserung (RSI) | AI systems autonomously develop more capable successors, which in turn build even better systems. | Seen as a loss-of-control risk because human oversight might no longer keep pace with development. | [1](https://digital-strategy.ec.europa.eu/en/library/eu-ai-scientific-panel-publishes-opinion-ai-rd-automation-and-recursive-self-improvement), [2](https://www.anthropic.com/news/risk-report-updates) |
+| Post-Quantum Cryptography (PQC) | Post-Quanten-Kryptografie (PQC) | Encryption methods designed to withstand attacks from both classical and quantum computers. | Migration has become more urgent since AI models found weaknesses in widely used cryptography. | [1](https://digital-strategy.ec.europa.eu/en/policies/post-quantum-cryptography), [2](https://openai.com/index/joint-statement-recent-advances-cryptography) |
+| Text and Data Mining (TDM) | Text- und Data-Mining (TDM) | Automated analysis of digital text and data to derive patterns, trends, and correlations. | EU copyright law permits it under certain conditions; whether AI model training qualifies is disputed in court. | [1](https://eur-lex.europa.eu/eli/dir/2019/790/oj) |
 
 ## 7. Industry & Medicine
 
@@ -266,10 +269,10 @@ graph TD
 | Semantic Triple | Semantisches Tripel | A fact in the form subject-predicate-object (e.g. "A works at B"). | The basis for knowledge graphs. | [1](https://www.din.de/resource/blob/772610/e96445ca1cbb372071981604ca9f07a2/normungsroadmap-ki-data.pdf) |
 | Ambient Clinical Intelligence | ACI | AI that automatically documents doctor-patient conversations. | An application in medicine. | [1](https://mdai.ch/blog/von-llm-bis-halluzination/) |
 | Clinical Decision Support Systems | CDSS | Systems that give doctors medical recommendations. | Clinical support systems. | [1](https://mdai.ch/blog/von-llm-bis-halluzination/) |
-| Predictive Maintenance | Vorausschauende Wartung | The use of AI to monitor equipment condition and predict maintenance needs. | Helps industry minimize downtime and extend the life of machines. | – |
-| Robotic Process Automation (RPA) | Robotische Prozessautomatisierung | Software robots that automate structured, repetitive digital tasks on a PC. | Frees staff from monotonous clicking tasks in admin or customer support. | – |
-| Cognitive Computing | Kognitives Computing | A technology that simulates human thinking to deliver personalized recommendations. | Offers improved functionality and adaptability in areas like finance or HR. | – |
-| AI Bill of Materials (AI BoM) | KI-Stückliste | A structured list that identifies all AI-related components and dependencies in a pipeline. | Provides transparency and security about exactly which models and data were used. | – |
+| Predictive Maintenance | Vorausschauende Wartung | The use of AI to monitor equipment condition and predict maintenance needs. | Helps industry minimize downtime and extend the life of machines. | [1](https://arxiv.org/abs/1912.07383) |
+| Robotic Process Automation (RPA) | Robotische Prozessautomatisierung | Software robots that automate structured, repetitive digital tasks on a PC. | Frees staff from monotonous clicking tasks in admin or customer support. | [1](https://arxiv.org/abs/2204.00751) |
+| Cognitive Computing | Kognitives Computing | A technology that simulates human thinking to deliver personalized recommendations. | Offers improved functionality and adaptability in areas like finance or HR. | [1](https://arxiv.org/abs/2201.05945) |
+| AI Bill of Materials (AI BoM) | KI-Stückliste | A structured list that identifies all AI-related components and dependencies in a pipeline. | Provides transparency and security about exactly which models and data were used. | [1](https://arxiv.org/abs/2504.16743) |
 
 ## 8. Hardware & Metrics
 
@@ -295,7 +298,7 @@ graph LR
 | Perplexity | Perplexity | A measure of how good a model's predictions are (lower is better). | A metric for model evaluation. | [1](https://www.webconsulting.at/blog/ki-kompendium-business-bildung-2025) |
 | Big Data | Big Data | Enormous volumes of data, too complex for normal programs. | The fuel for AI training. | [1](https://www.ki.nrw/ki-schluesselbegriffe/), [2](https://www.coursera.org/de-DE/articles/ai-vs-deep-learning-vs-machine-learning-beginners-guide) |
 | Scalability | Skalierbarkeit | An AI system's ability to stay stable and efficient as user numbers grow massively. | Critical for a company-wide rollout of AI solutions without loss of performance. | [1](https://joerg-loehr.com/ki-glossar) |
-| Edge AI | Edge-KI | A form of AI processing that runs directly on the local device (e.g. a phone). | Reduces latency and improves privacy, since no data has to be sent to the cloud. | – |
+| Edge AI | Edge-KI | A form of AI processing that runs directly on the local device (e.g. a phone). | Reduces latency and improves privacy, since no data has to be sent to the cloud. | [1](https://arxiv.org/abs/2503.06027) |
 
 ## Visual Overview Diagrams
 
